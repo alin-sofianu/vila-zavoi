@@ -1,0 +1,65 @@
+.stay-amenities { padding-top: 85px; padding-bottom: 90px; border-top: 1px solid #263f3526; }
+.stay-amenities-heading .eyebrow { color: #96603f; font-size: .875rem; margin-bottom: 22px; }
+.stay-amenities h2 { font-size: clamp(2.8rem, 4vw, 4.2rem); line-height: 1.04; letter-spacing: -.025em; }
+.stay-amenities h2 em { color: #79684d; }
+.stay-amenity-groups { display: grid; grid-template-columns: 1.6fr 1fr; gap: 65px; margin-top: 54px; }
+.stay-amenity-group h3 { font-family: Manrope, sans-serif; font-size: .875rem; font-weight: 600; letter-spacing: .14em; padding-bottom: 22px; border-bottom: 1px solid #263f3526; }
+.stay-amenity-group ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 0 36px; }
+.stay-amenity-group .stay-room-amenities { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.stay-amenity-group li { display: flex; align-items: center; gap: 20px; min-height: 100px; padding-block: 22px; font-size: 1rem; line-height: 1.65; border-bottom: 1px solid #263f351a; }
+.stay-amenity-group li svg { color: #96603f; width: 30px; height: 30px; }
+.stay-bathroom-group { padding-left: 45px; border-left: 1px solid #263f3526; }
+.stay-pricing { background: #173c30; color: #f7f6f0; padding-block: 86px 74px; }
+.stay-pricing-heading { display: grid; grid-template-columns: 1.25fr 1fr; align-items: end; gap: 60px; margin-bottom: 42px; }
+.stay-pricing-heading .eyebrow { color: #e3b58a; font-size: .875rem; margin-bottom: 22px; }
+.stay-pricing h2 { font-size: clamp(3rem, 4.2vw, 4.5rem); line-height: 1.04; letter-spacing: -.025em; }
+.stay-pricing h2 em { color: #e3b58a; }
+.stay-pricing-source { color: #d3ddce; font-size: 1rem; line-height: 1.8; max-width: 425px; }
+.stay-pricing-source strong { color: #f7f6f0; font-weight: 600; }
+.stay-pricing-source a { white-space: nowrap; text-decoration: underline; text-underline-offset: 4px; text-decoration-color: #e3b58a8c; }
+.stay-pricing-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; }
+.stay-rate { padding: 31px 30px 29px; background: #f2f1e7; color: var(--ink); border-top: 3px solid #bc825c; }
+.stay-rate h3 { font-size: clamp(1.7rem, 2.4vw, 2.2rem); line-height: 1.2; }
+.stay-rate-price { display: flex; align-items: center; gap: 15px; padding-block: 22px 23px; }
+.stay-rate-price strong { font-family: var(--serif); font-size: clamp(4.5rem, 6vw, 6rem); font-weight: 400; line-height: 1; letter-spacing: -.04em; }
+.stay-rate-price > span { font-size: .875rem; font-weight: 600; line-height: 1.5; }
+.stay-rate-price small { display: block; font-size: .875rem; font-weight: 400; color: #667060; margin-top: 4px; }
+.stay-rate-breakfast { border-top: 1px solid #263f3526; padding-top: 18px; font-size: 1rem; }
+.stay-pricing-bottom { display: flex; justify-content: space-between; align-items: center; gap: 40px; margin-top: 32px; }
+.stay-pricing-bottom > p { max-width: 680px; color: #c2cfbb; font-size: .875rem; line-height: 1.8; }
+.stay-pricing-bottom > p a { color: #edeedc; border-bottom: 1px solid #dcb59070; }
+.stay-pricing-bottom .button { flex-shrink: 0; }
+@media (max-width: 1000px) {
+  .stay-amenities { padding-block: 65px; }
+  .stay-amenity-groups { gap: 35px; grid-template-columns: 1.7fr 1fr; }
+  .stay-bathroom-group { padding-left: 28px; }
+  .stay-amenity-group ul { column-gap: 22px; }
+  .stay-amenity-group li { gap: 13px; }
+  .stay-pricing { padding-block: 65px; }
+  .stay-pricing-heading { gap: 30px; }
+  .stay-pricing-grid { gap: 15px; }
+  .stay-rate { padding-inline: 22px; }
+  .stay-rate h3 { min-height: 2.4em; }
+  .stay-pricing-bottom { gap: 25px; }
+}
+@media (max-width: 650px) {
+  .stay-amenities { padding-block: 50px; }
+  .stay-amenities-heading .eyebrow { font-size: .75rem; margin-bottom: 19px; }
+  .stay-amenities h2 { font-size: 3rem; }
+  .stay-amenity-groups { grid-template-columns: 1fr; gap: 38px; margin-top: 35px; }
+  .stay-amenity-group h3 { padding-bottom: 18px; }
+  .stay-amenity-group ul { column-gap: 20px; }
+  .stay-amenity-group li { flex-direction: column; align-items: flex-start; justify-content: flex-start; gap: 13px; min-height: 0; padding-block: 23px; }
+  .stay-bathroom-group { padding: 0; border: 0; }
+  .stay-bathroom-group li { flex-direction: row; align-items: center; gap: 20px; }
+  .stay-pricing { padding-block: 50px; }
+  .stay-pricing-heading { grid-template-columns: 1fr; gap: 24px; margin-bottom: 30px; }
+  .stay-pricing-heading .eyebrow { font-size: .75rem; margin-bottom: 19px; }
+  .stay-pricing h2 { font-size: 3.2rem; }
+  .stay-pricing-grid { grid-template-columns: 1fr; gap: 17px; }
+  .stay-rate { padding: 28px; }
+  .stay-rate h3 { font-size: 2.1rem; min-height: 0; }
+  .stay-rate-price { padding-block: 17px 20px; }
+  .stay-rate-price strong { font-size: 5rem; }
+  .stay-pricing-bottom { flex-direction: column; align-items: flex-start; gap: 24px; margin-top: 26px; }
+}

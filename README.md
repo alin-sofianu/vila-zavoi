@@ -1,0 +1,91 @@
+# Vila Zăvoi
+
+Romanian website built in the existing React + Vite + Tailwind project. The six routes are `/`, `/restaurant`, `/cazare`, `/galerie`, `/contact`, and `/rezervari`. No hosting service is configured and nothing has been deployed.
+
+## Local development
+
+The existing development server remains under your control. Its preview is at `http://localhost:5173`.
+
+```powershell
+npm.cmd run dev
+npm.cmd run build
+```
+
+The build produces a static `dist/` folder with pre-rendered HTML for every page and a `404.html`. `dist-ssr/` is an intermediate rendering bundle and is not the folder to publish. The project keeps the existing React compiler and Tailwind Vite plugins.
+
+## Hero film and supplied logos
+
+The active, compressed hero file is:
+
+```text
+src/assets/video/vila-zavoi-hero-compressed.mp4
+```
+
+This owner-supplied file already includes the full forward/reverse sequence and audio. Earlier source clips remain in `src/assets/video/` as originals and are no longer used by the build.
+
+Every production build runs `scripts/prepare-brand-media.mjs`. It copies the compressed video and audio streams to `public/media/vila-zavoi-hero.mp4` without re-encoding them, adding a reverse pass, or changing the duration. Only MP4 playback metadata is moved to the beginning for fast loading. The compressed source is preserved, and a source fingerprint in the video URL refreshes the browser when the file changes.
+
+The delivered hero is approximately 4.02 MB, 19.92 seconds, 1920 x 1080 at 24 fps, with AAC audio. This is about 69% smaller than the previous 12.82 MB generated loop. Do future compression on the active source file above; the build will retain its compressed streams.
+
+The original logo files are `src/assets/logo-white.png` and `src/assets/logo-brown.png`. The navbar and footer use white artwork over dark backgrounds; the light gallery navbar uses brown artwork. Optimized transparent WebP copies are generated in `public/brand/`.
+
+After replacing source assets while the development server is running, run:
+
+```powershell
+npm.cmd run prepare-media
+```
+
+Sound is requested on by default, with a far-right navbar toggle while the hero is available. If a browser rejects audible autoplay, the video continues muted and the toggle shows that actual state. The separate hero pause/play control remains available.
+
+The player loops the already prepared forward/reverse sequence, pauses outside the viewport or when the tab is hidden, and uses the poster on failure. Native play, pause, and volume events keep its controls accurate. Reduced-motion visitors receive a still image and no video. Preparation extracts matching first-frame posters in AVIF and WebP for desktop and mobile, and optimizes both supplied logos.
+
+## Content and assets
+
+- Photos come from the business's [existing website](https://www.hotelcastel.ro/vilazavoi/), including its Restaurant, Cazare, and Galerie pages. Optimized files are local in `public/media/`.
+- The phone (`0744 487 505`), address (`Strada Știrbei Vodă 11, 245900 Râmnicu Vâlcea`), and Google rating snapshot (`4.0`, `717` reviews) use the supplied Google Maps information. The old site's conflicting hotel contact details were omitted.
+- Review excerpts are verbatim and attributed, with a link to [their source and full context](https://restaurantguru.com/Taverna-Zavoi-Ramnicu-Valcea). They are not translated or given invented star ratings.
+- Accommodation amenities and restaurant categories come from the existing site. Accommodation lists six room amenities and three bathroom amenities with individual icons. At the owner's request, the pricing section reproduces the original accommodation page's 160 / 180 / 200 RON nightly rates, prominently labeled as 2020 prices and linked to phone confirmation for current rates. Event capacity, history, and unconfirmed operating hours are omitted. The hours section links to a phone call for the current schedule.
+- The location map is an original illustration, explicitly labeled as illustrative. The map, address, and directions button all open Google Maps directions.
+- All branding uses the supplied white or brown villa artwork, including the navbar, footer, section accents, map marker, accommodation callout, and favicon. `scripts/prepare-favicons.mjs` generates PNG, ICO, and Apple touch icons directly from the complete white logo on a forest background during media preparation. No custom SVG logo is used. Manrope and Cormorant Garamond are self-hosted with their OFL licenses in `public/fonts/`.
+- No placeholder menu, fake availability, fake confirmation, tracking, or external booking service is included. Reservations prepare a visitor's preferred dates and party size for a direct phone call. This form does not send or store information.
+
+For future updates, useful assets include current opening hours, the current menu with allergen information, and newer room/terrace photographs.
+
+## Images
+
+The Restaurant page includes every distinct photograph from the [original restaurant page](https://www.hotelcastel.ro/vilazavoi/restaurant/): 31 photo entries resolve to 27 unique files, with four exact duplicates consolidated. The photos are arranged into kitchen, bar, and atmosphere sections, with an accessible enlarged viewer, keyboard navigation, and reservation links.
+
+Responsive WebP copies (480, 960, and 1600 pixels, plus a 1920-pixel restaurant hero) live in `public/media/restaurant/`. The source URLs, captions, and dimensions are recorded in `src/restaurant-photos.json`. All image sizes together occupy approximately 5.59 MB; browsers select an appropriate size, and gallery images load lazily. Original downloads remain under the ignored `.reference/restaurant-originals/` folder. Run `npm.cmd run restaurant-media` to regenerate the optimized copies from that local archive; this import is separate from the production build.
+
+The hero is served as AVIF with WebP fallback and a smaller mobile source. Other images use WebP and below-the-fold images load lazily. To optimize a folder of named JPG/PNG replacements:
+
+```powershell
+npm.cmd run images -- ./my-photos ./public/media
+```
+
+Use the existing media filenames without the extension. During this session, original downloads and processed JPGs were archived under the ignored `.reference/` directory. They are unnecessary for the app or production build.
+
+## Manual publication later
+
+The site expects to be hosted at a domain root, with directory-index support for its pre-rendered routes. Set your actual HTTPS domain at build time to add absolute Open Graph image URLs, canonical URLs, and a sitemap:
+
+```powershell
+$env:SITE_URL = 'https://your-confirmed-domain.ro'
+npm.cmd run build
+```
+
+Do not use the example domain as a real business address. Upload the contents of `dist/` to your chosen host. For static hosts, serve each route's `index.html` and configure the generated `404.html`. Enable compression and long caching for hashed `/assets/` files; use a shorter cache policy for HTML and named media files.
+
+Before publishing, confirm the factual details and inspect the finished film, sound controls, seamless loop, mobile layout, and performance on real devices.
+
+## Verification in this session
+
+Production build passed. The supplied hero video was checked in Chrome, including autoplay and pause/resume; its generated MP4 has fast-start metadata. The white navbar logo, brown gallery variant, phone layout at 375 x 667, visible phone pause control, and mobile menu were visually inspected. Both logos and the video return HTTP 200 from the running preview. The original silent behavior was later replaced with default-on audio and a navbar sound toggle.
+
+Earlier checks covered desktop page layouts, gallery category filtering, photo enlargement, keyboard navigation, Escape dismissal, and phone/directions links. Full booking date submission and a Lighthouse performance audit remain outside the completed browser checks. No deployment was performed.
+
+Latest media update: the forward/reverse sequence was verified by comparing decoded frames at four mirrored positions, including the turnaround. The generated clip has fast-start metadata; its original audio has now been restored. The production build passed.
+
+Audio update verification: the encoded AAC track was checked for non-silent audio, the production build passed, and Chrome confirmed audible playback. The far-right navbar toggle was tested in both directions; its label and the browser audio indicator changed correctly. Browsers that reject audible autoplay use muted playback until the visitor enables sound.
+
+Compressed media verification: video and audio packet hashes match the owner-supplied compressed file, decoding succeeds, the preview serves the smaller asset, and the production build contains the identical delivered file.

@@ -1,0 +1,658 @@
+[
+  {
+    "id": "entrance",
+    "category": "Atmosferă",
+    "caption": "Intrarea vilei, la lumina lumânărilor",
+    "width": 2560,
+    "height": 1703,
+    "sources": [
+      "https://www.hotelcastel.ro/vilazavoi/wp-content/uploads/2020/08/Flavia_0018-scaled.jpg",
+      "https://www.hotelcastel.ro/vilazavoi/wp-content/uploads/2020/08/Flavia_0018-1-scaled.jpg"
+    ],
+    "variants": [
+      {
+        "src": "/media/restaurant/entrance-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/media/restaurant/entrance-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/media/restaurant/entrance-1600.webp",
+        "width": 1600
+      }
+    ]
+  },
+  {
+    "id": "cocktails-bar",
+    "category": "La bar",
+    "caption": "Culori și citrice la bar",
+    "width": 2560,
+    "height": 1709,
+    "sources": [
+      "https://www.hotelcastel.ro/vilazavoi/wp-content/uploads/2020/08/AXU_5743-scaled.jpg",
+      "https://www.hotelcastel.ro/vilazavoi/wp-content/uploads/2020/08/AXU_5743-1-scaled.jpg"
+    ],
+    "variants": [
+      {
+        "src": "/media/restaurant/cocktails-bar-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/media/restaurant/cocktails-bar-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/media/restaurant/cocktails-bar-1600.webp",
+        "width": 1600
+      }
+    ]
+  },
+  {
+    "id": "warm-light",
+    "category": "Atmosferă",
+    "caption": "Lumină caldă",
+    "width": 1600,
+    "height": 1200,
+    "sources": [
+      "https://www.hotelcastel.ro/vilazavoi/wp-content/uploads/2020/08/lamp_chandelier_light_123374_1600x1200.jpg",
+      "https://www.hotelcastel.ro/vilazavoi/wp-content/uploads/2020/08/lamp_chandelier_light_123374_1600x1200-1.jpg"
+    ],
+    "variants": [
+      {
+        "src": "/media/restaurant/warm-light-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/media/restaurant/warm-light-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/media/restaurant/warm-light-1600.webp",
+        "width": 1600
+      }
+    ]
+  },
+  {
+    "id": "amber-reflections",
+    "category": "Atmosferă",
+    "caption": "Reflexe de lumină",
+    "width": 1600,
+    "height": 1200,
+    "sources": [
+      "https://www.hotelcastel.ro/vilazavoi/wp-content/uploads/2020/08/glass_drops_glare_close_up_117935_1600x1200.jpg",
+      "https://www.hotelcastel.ro/vilazavoi/wp-content/uploads/2020/08/glass_drops_glare_close_up_117935_1600x1200-1.jpg"
+    ],
+    "variants": [
+      {
+        "src": "/media/restaurant/amber-reflections-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/media/restaurant/amber-reflections-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/media/restaurant/amber-reflections-1600.webp",
+        "width": 1600
+      }
+    ]
+  },
+  {
+    "id": "bottles",
+    "category": "La bar",
+    "caption": "Detalii de la bar",
+    "width": 1707,
+    "height": 2560,
+    "sources": [
+      "https://www.hotelcastel.ro/vilazavoi/wp-content/uploads/2020/08/ONE_8314prel-scaled.jpg"
+    ],
+    "variants": [
+      {
+        "src": "/media/restaurant/bottles-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/media/restaurant/bottles-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/media/restaurant/bottles-1600.webp",
+        "width": 1600
+      }
+    ]
+  },
+  {
+    "id": "fresh-orange",
+    "category": "La bar",
+    "caption": "Pahare cu suc de portocale",
+    "width": 1707,
+    "height": 2560,
+    "sources": [
+      "https://www.hotelcastel.ro/vilazavoi/wp-content/uploads/2020/08/ONE_8309prel-scaled.jpg"
+    ],
+    "variants": [
+      {
+        "src": "/media/restaurant/fresh-orange-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/media/restaurant/fresh-orange-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/media/restaurant/fresh-orange-1600.webp",
+        "width": 1600
+      }
+    ]
+  },
+  {
+    "id": "canapes",
+    "category": "Bucătărie",
+    "caption": "Aperitive pentru masa împreună",
+    "width": 1707,
+    "height": 2560,
+    "sources": [
+      "https://www.hotelcastel.ro/vilazavoi/wp-content/uploads/2020/08/ONE_8324prel-scaled.jpg"
+    ],
+    "variants": [
+      {
+        "src": "/media/restaurant/canapes-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/media/restaurant/canapes-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/media/restaurant/canapes-1600.webp",
+        "width": 1600
+      }
+    ]
+  },
+  {
+    "id": "mici",
+    "category": "Bucătărie",
+    "caption": "Mici și garnitură",
+    "width": 2000,
+    "height": 1300,
+    "sources": [
+      "https://www.hotelcastel.ro/vilazavoi/wp-content/uploads/2020/08/MG_9815-as-Smart-Object-1.jpg"
+    ],
+    "variants": [
+      {
+        "src": "/media/restaurant/mici-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/media/restaurant/mici-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/media/restaurant/mici-1600.webp",
+        "width": 1600
+      }
+    ]
+  },
+  {
+    "id": "grilled-sausage",
+    "category": "Bucătărie",
+    "caption": "Cârnat la grătar, cu garnitură",
+    "width": 2000,
+    "height": 1246,
+    "sources": [
+      "https://www.hotelcastel.ro/vilazavoi/wp-content/uploads/2020/08/MG_9843-as-Smart-Object-1-1.jpg"
+    ],
+    "variants": [
+      {
+        "src": "/media/restaurant/grilled-sausage-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/media/restaurant/grilled-sausage-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/media/restaurant/grilled-sausage-1600.webp",
+        "width": 1600
+      }
+    ]
+  },
+  {
+    "id": "sausage-plate",
+    "category": "Bucătărie",
+    "caption": "Platou cu cârnați și muștar",
+    "width": 2000,
+    "height": 1169,
+    "sources": [
+      "https://www.hotelcastel.ro/vilazavoi/wp-content/uploads/2020/08/MG_9918-as-Smart-Object-1.jpg"
+    ],
+    "variants": [
+      {
+        "src": "/media/restaurant/sausage-plate-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/media/restaurant/sausage-plate-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/media/restaurant/sausage-plate-1600.webp",
+        "width": 1600
+      }
+    ]
+  },
+  {
+    "id": "american-burger",
+    "category": "Bucătărie",
+    "caption": "Burger și cartofi, pe platou de lemn",
+    "width": 2560,
+    "height": 1708,
+    "sources": [
+      "https://www.hotelcastel.ro/vilazavoi/wp-content/uploads/2020/08/American-burgers-scaled.jpg"
+    ],
+    "variants": [
+      {
+        "src": "/media/restaurant/american-burger-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/media/restaurant/american-burger-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/media/restaurant/american-burger-1600.webp",
+        "width": 1600
+      },
+      {
+        "src": "/media/restaurant/american-burger-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  {
+    "id": "cocktails-citrus",
+    "category": "La bar",
+    "caption": "Pahare cu mentă, citrice și gheață",
+    "width": 2560,
+    "height": 1709,
+    "sources": [
+      "https://www.hotelcastel.ro/vilazavoi/wp-content/uploads/2020/08/AXU_5754-scaled.jpg"
+    ],
+    "variants": [
+      {
+        "src": "/media/restaurant/cocktails-citrus-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/media/restaurant/cocktails-citrus-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/media/restaurant/cocktails-citrus-1600.webp",
+        "width": 1600
+      }
+    ]
+  },
+  {
+    "id": "cappuccino",
+    "category": "La bar",
+    "caption": "O ceașcă de cappuccino",
+    "width": 1600,
+    "height": 1200,
+    "sources": [
+      "https://www.hotelcastel.ro/vilazavoi/wp-content/uploads/2020/08/coffee_cappuccino_cup_162518_1600x1200.jpg"
+    ],
+    "variants": [
+      {
+        "src": "/media/restaurant/cappuccino-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/media/restaurant/cappuccino-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/media/restaurant/cappuccino-1600.webp",
+        "width": 1600
+      }
+    ]
+  },
+  {
+    "id": "espresso",
+    "category": "La bar",
+    "caption": "Cafea, de sus",
+    "width": 1600,
+    "height": 1200,
+    "sources": [
+      "https://www.hotelcastel.ro/vilazavoi/wp-content/uploads/2020/08/coffee_espresso_cup_foam_spoon_116450_1600x1200.jpg"
+    ],
+    "variants": [
+      {
+        "src": "/media/restaurant/espresso-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/media/restaurant/espresso-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/media/restaurant/espresso-1600.webp",
+        "width": 1600
+      }
+    ]
+  },
+  {
+    "id": "coffee-table",
+    "category": "La bar",
+    "caption": "Pauza de cafea",
+    "width": 1600,
+    "height": 1200,
+    "sources": [
+      "https://www.hotelcastel.ro/vilazavoi/wp-content/uploads/2020/08/coffee_foam_cup_140184_1600x1200.jpg"
+    ],
+    "variants": [
+      {
+        "src": "/media/restaurant/coffee-table-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/media/restaurant/coffee-table-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/media/restaurant/coffee-table-1600.webp",
+        "width": 1600
+      }
+    ]
+  },
+  {
+    "id": "coffee-fire",
+    "category": "La bar",
+    "caption": "O cafea, în tihnă",
+    "width": 1600,
+    "height": 1200,
+    "sources": [
+      "https://www.hotelcastel.ro/vilazavoi/wp-content/uploads/2020/08/coffee_grill_cup_110673_1600x1200.jpg"
+    ],
+    "variants": [
+      {
+        "src": "/media/restaurant/coffee-fire-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/media/restaurant/coffee-fire-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/media/restaurant/coffee-fire-1600.webp",
+        "width": 1600
+      }
+    ]
+  },
+  {
+    "id": "double-burger",
+    "category": "Bucătărie",
+    "caption": "Burger dublu cu brânză și cartofi",
+    "width": 2560,
+    "height": 1709,
+    "sources": [
+      "https://www.hotelcastel.ro/vilazavoi/wp-content/uploads/2020/08/Dublu-Cheesburger-scaled.jpg"
+    ],
+    "variants": [
+      {
+        "src": "/media/restaurant/double-burger-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/media/restaurant/double-burger-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/media/restaurant/double-burger-1600.webp",
+        "width": 1600
+      }
+    ]
+  },
+  {
+    "id": "fireplace",
+    "category": "Atmosferă",
+    "caption": "În jurul șemineului",
+    "width": 2560,
+    "height": 1706,
+    "sources": [
+      "https://www.hotelcastel.ro/vilazavoi/wp-content/uploads/2020/08/Flavia_0014-scaled.jpg"
+    ],
+    "variants": [
+      {
+        "src": "/media/restaurant/fireplace-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/media/restaurant/fireplace-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/media/restaurant/fireplace-1600.webp",
+        "width": 1600
+      }
+    ]
+  },
+  {
+    "id": "piano",
+    "category": "Atmosferă",
+    "caption": "Pianul din interiorul vilei",
+    "width": 2560,
+    "height": 1703,
+    "sources": [
+      "https://www.hotelcastel.ro/vilazavoi/wp-content/uploads/2020/08/Flavia_0016-scaled.jpg"
+    ],
+    "variants": [
+      {
+        "src": "/media/restaurant/piano-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/media/restaurant/piano-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/media/restaurant/piano-1600.webp",
+        "width": 1600
+      }
+    ]
+  },
+  {
+    "id": "candlelight",
+    "category": "Atmosferă",
+    "caption": "Lumânări pe treptele de la intrare",
+    "width": 2560,
+    "height": 1703,
+    "sources": [
+      "https://www.hotelcastel.ro/vilazavoi/wp-content/uploads/2020/08/Flavia_0020-scaled.jpg"
+    ],
+    "variants": [
+      {
+        "src": "/media/restaurant/candlelight-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/media/restaurant/candlelight-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/media/restaurant/candlelight-1600.webp",
+        "width": 1600
+      }
+    ]
+  },
+  {
+    "id": "flower",
+    "category": "Atmosferă",
+    "caption": "Un detaliu floral",
+    "width": 1600,
+    "height": 1200,
+    "sources": [
+      "https://www.hotelcastel.ro/vilazavoi/wp-content/uploads/2020/08/flower_yellow_delicate_138583_1600x1200.jpg"
+    ],
+    "variants": [
+      {
+        "src": "/media/restaurant/flower-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/media/restaurant/flower-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/media/restaurant/flower-1600.webp",
+        "width": 1600
+      }
+    ]
+  },
+  {
+    "id": "hot-burger",
+    "category": "Bucătărie",
+    "caption": "Burger cu brânză, alături de cartofi",
+    "width": 2560,
+    "height": 1440,
+    "sources": [
+      "https://www.hotelcastel.ro/vilazavoi/wp-content/uploads/2020/08/Hot-burger-1-scaled.jpg"
+    ],
+    "variants": [
+      {
+        "src": "/media/restaurant/hot-burger-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/media/restaurant/hot-burger-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/media/restaurant/hot-burger-1600.webp",
+        "width": 1600
+      }
+    ]
+  },
+  {
+    "id": "lime",
+    "category": "La bar",
+    "caption": "Citrice, în detaliu",
+    "width": 1600,
+    "height": 1200,
+    "sources": [
+      "https://www.hotelcastel.ro/vilazavoi/wp-content/uploads/2020/08/lime_citrus_cut_fruit_116171_1600x1200.jpg"
+    ],
+    "variants": [
+      {
+        "src": "/media/restaurant/lime-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/media/restaurant/lime-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/media/restaurant/lime-1600.webp",
+        "width": 1600
+      }
+    ]
+  },
+  {
+    "id": "ice",
+    "category": "La bar",
+    "caption": "Gheață pentru un pahar răcoritor",
+    "width": 2560,
+    "height": 1707,
+    "sources": [
+      "https://www.hotelcastel.ro/vilazavoi/wp-content/uploads/2020/08/ONE_8317prel-scaled.jpg"
+    ],
+    "variants": [
+      {
+        "src": "/media/restaurant/ice-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/media/restaurant/ice-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/media/restaurant/ice-1600.webp",
+        "width": 1600
+      }
+    ]
+  },
+  {
+    "id": "grilled-chicken",
+    "category": "Bucătărie",
+    "caption": "Piept de pui cu legume la grătar",
+    "width": 2560,
+    "height": 1708,
+    "sources": [
+      "https://www.hotelcastel.ro/vilazavoi/wp-content/uploads/2020/08/Piept-de-pui-la-gratar-cu-legume-la-gratar-scaled.jpg"
+    ],
+    "variants": [
+      {
+        "src": "/media/restaurant/grilled-chicken-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/media/restaurant/grilled-chicken-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/media/restaurant/grilled-chicken-1600.webp",
+        "width": 1600
+      }
+    ]
+  },
+  {
+    "id": "wings",
+    "category": "Bucătărie",
+    "caption": "Aripioare cu cartofi și sosuri",
+    "width": 2560,
+    "height": 1440,
+    "sources": [
+      "https://www.hotelcastel.ro/vilazavoi/wp-content/uploads/2020/08/Platou-Aripioare-2-persoane-scaled.jpg"
+    ],
+    "variants": [
+      {
+        "src": "/media/restaurant/wings-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/media/restaurant/wings-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/media/restaurant/wings-1600.webp",
+        "width": 1600
+      }
+    ]
+  },
+  {
+    "id": "crispy-chicken",
+    "category": "Bucătărie",
+    "caption": "Șnițel de pui cu cartofi wedges",
+    "width": 2560,
+    "height": 1709,
+    "sources": [
+      "https://www.hotelcastel.ro/vilazavoi/wp-content/uploads/2020/08/Snitel-de-pui-in-crusta-de-tortilia-servit-cu-cartofi-wedges-scaled.jpg"
+    ],
+    "variants": [
+      {
+        "src": "/media/restaurant/crispy-chicken-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/media/restaurant/crispy-chicken-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/media/restaurant/crispy-chicken-1600.webp",
+        "width": 1600
+      }
+    ]
+  }
+]

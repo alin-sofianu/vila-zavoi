@@ -1,0 +1,47 @@
+/* Shared page geometry: wider content, with consistent edges for sections
+   whose backgrounds extend across the viewport. */
+:root {
+  --content-max: 1680px;
+  --content-gutter: clamp(24px, 4vw, 64px);
+  --content-edge: max(var(--content-gutter), calc((100vw - var(--content-max)) / 2 + var(--content-gutter)));
+}
+
+.section-shell {
+  max-width: var(--content-max);
+  padding-inline: var(--content-gutter);
+}
+
+.experiences.section-shell,
+.location.section-shell {
+  max-width: none;
+  padding-inline: var(--content-edge);
+}
+
+.page-hero-copy {
+  left: var(--content-edge);
+  right: var(--content-edge);
+}
+
+.hero-content {
+  max-width: 1240px;
+  inset-inline: 5%;
+}
+
+.restaurant-hero-content { max-width: var(--content-max); }
+.restaurant-hero-bottom { left: var(--content-gutter); right: var(--content-gutter); }
+.restaurant-events-copy { padding-inline: clamp(32px, 5vw, 80px) var(--content-edge); }
+
+@media (min-width: 651px) {
+  .reservation-form-wrap { padding-inline: clamp(32px, 4vw, 80px); }
+  .reservation-story > div:last-child { left: 9%; right: 7%; }
+}
+
+@media (max-width: 1150px) {
+  :root { --content-gutter: 5vw; }
+}
+
+@media (max-width: 650px) {
+  .restaurant-events-copy,
+  .reservation-form-wrap { padding-inline: var(--content-gutter); }
+  .reservation-story > div:last-child { left: var(--content-gutter); right: var(--content-gutter); }
+}

@@ -1,0 +1,179 @@
+/* Compact vertical rhythm across every route. Horizontal layout and readable
+   type sizes stay independent; inputs and tap targets retain usable heights. */
+:root {
+  --section-space: clamp(36px, 3.2vw, 52px);
+  --heading-space: 26px;
+  --copy-space: 14px;
+}
+
+.intro, .experiences, .reviews, .location, .editorial-split,
+.food-section, .events-section, .amenities, .stay-amenities,
+.stay-pricing, .stay-callout, .contact-details, .restaurant-section {
+  padding-block: var(--section-space);
+}
+
+.intro-top { padding-bottom: 16px; margin-bottom: 24px; }
+.intro-text p { margin-bottom: 12px; }
+.intro-grid, .experience-grid, .reviews, .location, .editorial-split,
+.events-section, .contact-details, .gallery-grid { row-gap: 24px; }
+.section-heading, .restaurant-section-heading, .stay-pricing-heading {
+  margin-bottom: var(--heading-space);
+  row-gap: 18px;
+}
+.section-heading .eyebrow, .editorial-split .eyebrow, .events-section .eyebrow,
+.reviews .eyebrow, .location .eyebrow, .contact-details .eyebrow,
+.stay-amenities-heading .eyebrow, .stay-pricing-heading .eyebrow,
+.restaurant-section-heading .eyebrow, .restaurant-events-copy .eyebrow {
+  margin-bottom: var(--copy-space);
+}
+.editorial-split h2, .events-section h2 { margin-bottom: 18px; }
+.editorial-split p:not(.eyebrow), .events-section p:not(.eyebrow) { margin-bottom: 12px; }
+.editorial-split .button { margin-top: 6px; }
+.editorial-image img { height: 420px; }
+.editorial-image figcaption { margin-top: 8px; }
+.experience h3 { margin-top: 18px; }
+.experience > p { margin-top: 10px; }
+.experience .text-link { margin-top: 12px; }
+.button { min-height: 48px; padding-block: 12px; }
+.text-link { padding-bottom: 4px; }
+
+.terrace-band { height: 390px; }
+.terrace-band .eyebrow { margin-bottom: 16px; }
+.terrace-band .button { min-height: 48px; margin-top: 20px; }
+.terrace-band-copy { padding-block: 24px; }
+.rating { margin-top: 22px; }
+.rating-note { margin-top: 12px; }
+.review-quotes figure { padding-bottom: 18px; margin-bottom: 20px; }
+.review-quotes blockquote { margin-bottom: 14px; }
+.location-copy { padding-top: 0; }
+.location-copy > p:not(.eyebrow), .address-link, .location .button { margin-top: 16px; }
+.hours { margin-top: 18px; padding-top: 14px; }
+.location-map { min-height: 480px; }
+
+.footer-invitation { padding-block: 38px; row-gap: 20px; }
+.footer-invitation .eyebrow { margin-bottom: 12px; }
+.footer-main { padding-block: 30px; row-gap: 24px; }
+.footer-main h3 { margin-bottom: 12px; }
+.footer-nav { row-gap: 8px; }
+.footer-contact > a { margin-bottom: 6px; }
+.footer-phone > span { margin-top: 7px; }
+.footer-bottom { padding-block: 15px; row-gap: 10px; }
+.mobile-nav { padding-block: 24px 20px; gap: 12px; }
+.mobile-phone { padding-top: 20px; }
+
+/* Inner-page heroes are shallower; the home film keeps its viewport height. */
+.page-hero { height: 500px; }
+.page-hero-copy { bottom: 46px; }
+.page-hero-copy .eyebrow { margin-bottom: 14px; }
+.page-hero-copy > p:last-child:not(.eyebrow) { margin-top: 16px; }
+.hero-content { gap: 16px; }
+.hero-content .hero-eyebrow { margin-bottom: 12px; }
+.hero-reservation { padding-block: 18px 14px; }
+.hero-reservation-fields { row-gap: 12px; }
+.hero-reservation-note { margin-top: 8px; }
+
+.restaurant-hero { min-height: 640px; height: min(720px, 86svh); }
+.restaurant-hero-content { padding-block: 128px 62px; }
+.restaurant-hero-copy .eyebrow { margin-bottom: 20px; }
+.restaurant-hero-copy > p:not(.eyebrow) { margin-top: 18px; }
+.restaurant-hero-copy .button { margin-top: 20px; }
+.restaurant-hero-bottom { bottom: 24px; }
+.restaurant-sections { padding-block: 18px; }
+.restaurant-section-intro .text-link { margin-top: 12px; }
+.restaurant-photo-grid { row-gap: 20px; }
+.restaurant-photo-caption { padding-top: 9px; }
+.restaurant-archive-note { margin-top: 22px; padding-top: 16px; }
+.restaurant-events-copy { padding-block: 48px; }
+.restaurant-events-image img { min-height: 480px; }
+.restaurant-events-copy > p:not(.eyebrow) { margin-top: 18px; }
+.restaurant-events-copy .button { margin-top: 20px; }
+.restaurant-events-phone { margin-top: 16px; }
+
+.stay-amenity-groups { margin-top: 32px; row-gap: 24px; }
+.stay-amenity-group h3 { padding-bottom: 14px; }
+.stay-amenity-group li { min-height: 78px; padding-block: 14px; }
+.stay-rate { padding-block: 22px; }
+.stay-rate-price { padding-block: 16px; }
+.stay-rate-breakfast { padding-top: 12px; }
+.stay-pricing-bottom { margin-top: 22px; row-gap: 18px; }
+.stay-callout .eyebrow { margin-bottom: 10px; }
+.contact-box > svg { margin-bottom: 12px; }
+.contact-box h3 { margin-bottom: 9px; }
+.contact-box p { margin-top: 8px; }
+
+.gallery-heading { padding-block: 148px 26px; }
+.gallery-heading > .eyebrow { margin-bottom: 16px; }
+.gallery-heading > p:not(.eyebrow) { margin-top: 14px; }
+.gallery-filters { margin-top: 22px; }
+.gallery-filters button { min-height: 44px; padding-block: 9px; }
+.gallery-grid { row-gap: 18px; }
+.gallery-photo > span { padding-block: 10px; }
+.gallery-footnote { padding-block: 12px 36px; }
+
+.reservations-page, .reservation-story { min-height: 780px; }
+.reservation-form-wrap { padding-block: 140px 40px; }
+.reservation-form-wrap > .eyebrow { margin-bottom: 14px; }
+.reservation-form-wrap > p:not(.eyebrow) { margin-top: 14px; }
+.reservation-story .eyebrow { margin-bottom: 16px; }
+.reservation-story p:not(.eyebrow) { margin-top: 16px; }
+.reservation-story .reservation-phone { margin-top: 22px; }
+.reservation-tabs { margin-block: 20px; }
+.reservation-tabs button { padding-block: 12px; gap: 7px; }
+.form-grid { row-gap: 14px; }
+.form-submit { margin-top: 20px; }
+.form-note { margin-top: 10px; }
+.reservation-contact-summary { padding-block: 16px; margin-block: 18px; }
+.reservation-contact-summary h3 { margin-bottom: 10px; }
+.reservation-contact-summary dl { row-gap: 8px; margin-bottom: 12px; }
+.reservation-result { padding-block: 16px; margin-top: 18px; }
+.not-found { padding-block: 148px 64px; }
+.not-found h1 { margin-block: 18px; }
+
+@media (max-width: 650px) {
+  :root { --section-space: 32px; --heading-space: 22px; --copy-space: 12px; }
+  .intro-top { padding-bottom: 14px; margin-bottom: 18px; }
+  .intro-grid, .experience-grid, .reviews, .location, .editorial-split,
+  .events-section, .contact-details { row-gap: 22px; }
+  .editorial-image img { height: auto; }
+  .experience h3 { margin-top: 14px; }
+  .terrace-band { height: 350px; }
+  .location-map { min-height: 340px; }
+  .footer-invitation { padding-block: 28px; }
+  .footer-main { padding-block: 24px; row-gap: 22px; }
+  .footer-bottom { padding-block: 14px; }
+  .page-hero { height: 420px; }
+  .page-hero-copy { bottom: 32px; }
+  .hero-content { gap: 10px; }
+  .hero-reservation { padding-block: 12px; }
+  .hero-reservation-fields { row-gap: 6px; }
+  .hero-reservation-note { margin-top: 7px; }
+  .restaurant-hero { height: 690px; min-height: 0; }
+  .restaurant-hero-content { padding-block: 115px 64px; }
+  .restaurant-hero-copy .eyebrow { margin-bottom: 18px; }
+  .restaurant-hero-copy > p:not(.eyebrow) { margin-top: 16px; }
+  .restaurant-hero-copy .button { margin-top: 18px; }
+  .restaurant-sections { padding-block: 16px; }
+  .restaurant-photo-grid { row-gap: 18px; }
+  .restaurant-events-copy { padding-block: 38px 32px; }
+  .restaurant-events-image { height: 260px; }
+  .restaurant-events-image img { min-height: 0; }
+  .stay-amenity-groups { margin-top: 24px; row-gap: 26px; }
+  .stay-amenity-group li { min-height: 0; padding-block: 14px; gap: 9px; }
+  .stay-bathroom-group li { gap: 16px; }
+  .stay-rate { padding-block: 20px; }
+  .stay-rate-price { padding-block: 12px 14px; }
+  .gallery-heading { padding-block: 116px 22px; }
+  .gallery-filters { margin-top: 18px; }
+  .gallery-footnote { padding-bottom: 28px; }
+  .reservations-page { min-height: 0; }
+  .reservation-story { min-height: 460px; }
+  .reservation-story > div:last-child { bottom: 30px; }
+  .reservation-form-wrap { padding-block: 32px; }
+  .reservation-tabs { margin-block: 18px; }
+  .not-found { padding-block: 116px 40px; }
+}
+
+@media (max-height: 550px) {
+  .hero-content { gap: 8px; }
+  .hero-reservation { padding-block: 10px; }
+}
