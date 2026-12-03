@@ -1,5 +1,5 @@
 /* Supplied villa artwork: white over imagery and green, brown over ivory. */
-.site-header>.brand{grid-column:1;grid-row:1;justify-self:center}
+.site-header>.brand{grid-column:2;grid-row:1;justify-self:center}
 .desktop-nav-left{grid-column:1;grid-row:1;justify-self:end}
 .desktop-nav-right{grid-column:3;grid-row:1;justify-self:start}
 .header-controls{position:absolute;inset-inline-end:4.2%;display:flex;align-items:center;gap:12px;z-index:32}
