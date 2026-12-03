@@ -3,13 +3,18 @@ import heroMedia from './hero-media.json'
 import { useHeroVideo } from './useHeroVideo'
 import HeroReservationForm from './HeroReservationForm'
 import Restaurant from './Restaurant'
+import Gallery from './Gallery'
 import { AccommodationAmenities, AccommodationPricing } from './AccommodationDetails'
+import AccommodationGallery from './AccommodationGallery'
 import { localDate, nextDate, displayDate } from './booking'
 import './App.css'
 import './brand.css'
 import './hero.css'
 import './layout.css'
 import './spacing.css'
+import './location.css'
+import './footer.css'
+import './readability.css'
 
 const PHONE = '0744 487 505'
 const TEL = 'tel:+40744487505'
@@ -39,6 +44,7 @@ function Icon({ name, size = 22 }) {
     play: <path d="m8 4 12 8-12 8V4Z" />,
     close: <path d="m5 5 14 14m0-14L5 19" />,
     chevron: <path d="m8 4 8 8-8 8" />,
+    up: <path d="M12 20V4m-6 6 6-6 6 6" />,
     wifi: <><path d="M2 8a16 16 0 0 1 20 0M5 12a11 11 0 0 1 14 0m-11 4a6 6 0 0 1 8 0" /><circle cx="12" cy="20" r=".5" /></>,
     sun: <><circle cx="12" cy="12" r="4" /><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2" /></>,
     check: <path d="m4 12 5 5L20 6" />,
@@ -48,6 +54,17 @@ function Icon({ name, size = 22 }) {
 
 function LogoArtwork({ color = 'brown', className = '' }) {
   return <img className={className} src={`/brand/logo-${color}.webp`} width="384" height="236" alt="" aria-hidden="true" loading="lazy" />
+}
+
+function LocationPin() {
+  return <svg className="location-pin" viewBox="0 0 80 104" width="80" height="104" fill="none" aria-hidden="true">
+    <ellipse className="location-pin-pulse" cx="40" cy="90" rx="24" ry="9"/>
+    <ellipse className="location-pin-shadow" cx="40" cy="90" rx="15" ry="4"/>
+    <g className="location-pin-body">
+      <path d="M40 6C24.5 6 12 18.5 12 34c0 21 28 48 28 48s28-27 28-48C68 18.5 55.5 6 40 6Z"/>
+      <circle cx="40" cy="33" r="10"/>
+    </g>
+  </svg>
 }
 
 function Brand({ footer = false }) {
@@ -152,7 +169,7 @@ function Hero({ media, onReserve }) {
     </div>
     <div className="hero-shade" />
     <div className="hero-content"><div className="hero-copy parallax-layer" data-depth="0.12"><p className="eyebrow hero-eyebrow"><span /> RESTAURANT · CAZARE · EVENIMENTE <span /></p><h1 tabIndex="-1">În inima parcului.<br />Aproape de <em>tine.</em></h1></div><HeroReservationForm onReserve={onReserve}/></div>
-    <div className="hero-bottom parallax-layer" data-depth="0.045"><div className="hero-location"><Icon name="pin" size={19} /><span>PARCUL ZĂVOI<small>Râmnicu Vâlcea, România</small></span></div><div className="hero-media-controls">{hasVideo ? <><button className="pause-button" aria-label={media.playing ? 'Pune filmul pe pauză' : 'Redă filmul'} onClick={media.togglePlayback}><Icon name={media.playing ? 'pause' : 'play'} size={16} /></button></> : <span className="hero-gallery">UN LOC. MULTE POVEȘTI.</span>}</div></div>
+    {/* <div className="hero-bottom parallax-layer" data-depth="0.045"><div className="hero-location"><Icon name="pin" size={19} /><span>PARCUL ZĂVOI<small>Râmnicu Vâlcea, România</small></span></div><div className="hero-media-controls">{hasVideo ? <><button className="pause-button" aria-label={media.playing ? 'Pune filmul pe pauză' : 'Redă filmul'} onClick={media.togglePlayback}><Icon name={media.playing ? 'pause' : 'play'} size={16} /></button></> : <span className="hero-gallery">UN LOC. MULTE POVEȘTI.</span>}</div></div> */}
   </section>
 }
 
@@ -179,11 +196,19 @@ function Reviews() {
 }
 
 function Location() {
-  return <section className="location section-shell"><div className="location-copy"><p className="eyebrow">ÎN MIJLOCUL VERDELUI. ÎN MIJLOCUL ORAȘULUI.</p><h2>Drumul tău<br /><em>spre Zăvoi.</em></h2><p>Ne găsești în Parcul Zăvoi, în Râmnicu Vâlcea. Vino pentru o plimbare, o masă sau câteva zile în ritmul tău.</p><a className="address-link" href={MAPS} target="_blank" rel="noreferrer"><Icon name="pin" /><span>Strada Știrbei Vodă 11<br />245900, Râmnicu Vâlcea</span></a><a className="button button-forest" href={MAPS} target="_blank" rel="noreferrer">Deschide indicațiile de orientare</a><div className="hours"><Icon name="sun" /><div><h3>Program & vizite</h3><p>Pentru programul actual al restaurantului și terasei, <a href={TEL}>sună-ne înainte de vizită.</a></p></div></div></div><a className="location-map" href={MAPS} target="_blank" rel="noreferrer" aria-label="Deschide traseul spre Vila Zăvoi în Google Maps"><svg className="map-art" viewBox="0 0 650 650" fill="none" aria-hidden="true"><rect width="650" height="650" fill="#e6e9df"/><path d="M-30 68 180 170 280 130 415 245 680 180M-20 440 150 390 260 500 460 430 680 510M85-20 180 170 150 390 70 680M420-20 395 160 415 245 460 430 530 680" stroke="#f8f6f0" strokeWidth="25"/><path d="m-30 68 210 102 100-40 135 115 265-65M-20 440l170-50 110 110 200-70 220 80M85-20l95 190-30 220-80 290M420-20l-25 180 20 85 45 185 70 250" stroke="#d5d9cd" strokeWidth="1"/><path d="M210 190c60-50 176 8 189 80s-28 168-101 168-116-76-112-135 4-86 24-113Z" fill="#bcc9ac"/><path d="M248 260c45-28 109-5 111 42s-50 74-82 51-65-70-29-93Z" fill="#92b9b1"/><path d="m210 190 44 43m-68 70 36-4m76 139 5-52m96-116-30 12" stroke="#f4f2e7" strokeWidth="8"/><path d="M0 595c125-77 175-22 250-72S405 555 650 430" stroke="#a5c4c6" strokeWidth="34"/><path d="M0 595c125-77 175-22 250-72S405 555 650 430" stroke="#c6dbda" strokeWidth="21"/></svg><span className="map-street street-one">STR. ȘTIRBEI VODĂ</span><span className="map-street street-two">RÂMNICU VÂLCEA</span><span className="map-park">PARCUL ZĂVOI</span><span className="map-marker"><LogoArtwork color="white" className="map-logo" /><span>VILA ZĂVOI</span></span><span className="map-label">Hai să ne întâlnim aici.</span><span className="map-caption">Hartă ilustrativă · Vezi traseul exact în Google Maps</span></a></section>
+  return <section className="location section-shell"><div className="location-copy"><p className="eyebrow">ÎN MIJLOCUL VERDELUI. ÎN MIJLOCUL ORAȘULUI.</p><h2>Drumul tău<br /><em>spre Zăvoi.</em></h2><p>Ne găsești în Parcul Zăvoi, în Râmnicu Vâlcea. Vino pentru o plimbare, o masă sau câteva zile în ritmul tău.</p><a className="address-link" href={MAPS} target="_blank" rel="noreferrer"><Icon name="pin" /><span>Strada Știrbei Vodă 11<br />245900, Râmnicu Vâlcea</span></a><a className="button button-forest" href={MAPS} target="_blank" rel="noreferrer">Deschide indicațiile de orientare</a><div className="hours"><Icon name="sun" /><div><h3>Program & vizite</h3><p>Pentru programul actual al restaurantului și terasei, <a href={TEL}>sună-ne înainte de vizită.</a></p></div></div></div><a className="location-map" href={MAPS} target="_blank" rel="noreferrer" aria-label="Deschide traseul spre Vila Zăvoi în Google Maps"><svg className="map-art" viewBox="0 0 650 650" fill="none" aria-hidden="true"><rect width="650" height="650" fill="#e6e9df"/><path d="M-30 68 180 170 280 130 415 245 680 180M-20 440 150 390 260 500 460 430 680 510M85-20 180 170 150 390 70 680M420-20 395 160 415 245 460 430 530 680" stroke="#f8f6f0" strokeWidth="25"/><path d="m-30 68 210 102 100-40 135 115 265-65M-20 440l170-50 110 110 200-70 220 80M85-20l95 190-30 220-80 290M420-20l-25 180 20 85 45 185 70 250" stroke="#d5d9cd" strokeWidth="1"/><path d="M210 190c60-50 176 8 189 80s-28 168-101 168-116-76-112-135 4-86 24-113Z" fill="#bcc9ac"/><path d="M248 260c45-28 109-5 111 42s-50 74-82 51-65-70-29-93Z" fill="#92b9b1"/><path d="m210 190 44 43m-68 70 36-4m76 139 5-52m96-116-30 12" stroke="#f4f2e7" strokeWidth="8"/><path d="M0 595c125-77 175-22 250-72S405 555 650 430" stroke="#a5c4c6" strokeWidth="34"/><path d="M0 595c125-77 175-22 250-72S405 555 650 430" stroke="#c6dbda" strokeWidth="21"/></svg><span className="map-street street-one">STR. ȘTIRBEI VODĂ</span><span className="map-street street-two">RÂMNICU VÂLCEA</span><span className="map-park">PARCUL ZĂVOI</span><LocationPin/><span className="map-label">Hai să ne întâlnim aici.</span><span className="map-caption">Vezi traseul exact în Google Maps</span></a></section>
 }
 
 function Footer() {
-  return <footer className="site-footer"><div className="footer-invitation section-shell"><div><p className="eyebrow">LASĂ-NE SĂ-ȚI PĂSTRĂM UN LOC</p><h2>Ne vedem <em>la Zăvoi.</em></h2></div><a className="footer-phone" href={TEL}>{PHONE}<span>INFORMAȚII & REZERVĂRI</span></a></div><div className="footer-main section-shell"><Brand footer /><div><h3>Descoperă</h3><div className="footer-nav">{Object.entries(pages).filter(([url]) => url !== '/').map(([url, page]) => <a href={url} data-page key={url}>{page.label}</a>)}</div></div><div className="footer-contact"><h3>Vino pe la noi</h3><a href={MAPS} target="_blank" rel="noreferrer">Strada Știrbei Vodă 11<br />245900, Râmnicu Vâlcea, România</a><a href={TEL}>{PHONE}</a></div></div><div className="footer-bottom section-shell"><span>© {new Date().getFullYear()} Vila Zăvoi</span><span>Restaurant · Cazare · Evenimente</span><a href="#top">Înapoi la început</a></div></footer>
+  return <footer className="site-footer">
+    <div className="footer-invitation section-shell"><div><p className="eyebrow">LASĂ-NE SĂ-ȚI PĂSTRĂM UN LOC</p><h2>Ne vedem <em>la Zăvoi.</em></h2></div><a className="footer-phone" href={TEL}>{PHONE}<span>INFORMAȚII & REZERVĂRI</span></a></div>
+    <div className="footer-main section-shell">
+      <Brand footer />
+      <div><h3>Descoperă</h3><nav className="footer-nav" aria-label="Descoperă Vila Zăvoi">{Object.entries(pages).filter(([url]) => url !== '/').map(([url, page]) => <a href={url} data-page key={url}>{page.label}</a>)}</nav></div>
+      <div className="footer-contact"><h3>Vino pe la noi</h3><a href={MAPS} target="_blank" rel="noreferrer">Strada Știrbei Vodă 11<br />245900, Râmnicu Vâlcea, România</a><a href={TEL}>{PHONE}</a></div>
+    </div>
+    <div className="footer-bottom section-shell"><span>© {new Date().getFullYear()} Vila Zăvoi</span><span>Restaurant · Cazare · Evenimente</span><a className="back-to-top" href="#top" aria-label="Înapoi la începutul paginii"><span>Înapoi la început</span><span className="back-to-top-icon"><Icon name="up" size={18}/></span></a></div>
+  </footer>
 }
 
 function PageHero({ eyebrow, title, emphasis, image, alt, children }) {
@@ -194,44 +219,11 @@ function Accommodation() {
   return <>
     <PageHero eyebrow="CAZARE ÎN PARCUL ZĂVOI" title="Lasă ziua să treacă." emphasis="Rămâi în tihnă." image="room-deluxe" alt="Cameră la Vila Zăvoi"><p>Un loc al tău, în mijlocul parcului.</p></PageHero>
     <section className="editorial-split section-shell"><div><p className="eyebrow">UN ALT RITM AL DIMINEȚILOR</p><h2>Odihnă în parc.<br /><em>Orașul, aproape.</em></h2><p>Fie că vii să descoperi Râmnicu Vâlcea sau călătorești pentru afaceri, camerele vilei îți oferă un loc de retragere între plimbări și întâlniri.</p><p>Vezi spațiile, apoi sună-ne. Îți spunem ce camere sunt disponibile și găsim împreună varianta potrivită sejurului tău.</p><a className="button button-forest" href="/rezervari?tip=cazare" data-page>Întreabă de disponibilitate</a></div><figure className="editorial-image"><img src="/media/room.webp" alt="Cameră cu pat dublu, mobilier din lemn și birou" width="1280" height="853" loading="lazy"/><figcaption>Un spațiu în care să-ți regăsești ritmul.</figcaption></figure></section>
+    <AccommodationGallery/>
     <AccommodationAmenities/>
     <AccommodationPricing/>
     <section className="stay-callout section-shell"><LogoArtwork className="stay-logo"/><div><p className="eyebrow">SEJURUL TĂU ÎNCEPE CU O CONVERSAȚIE</p><h2>Ce zile îți <em>păstrăm?</em></h2></div><a className="button button-forest" href={TEL}>Sună la {PHONE}</a></section>
   </>
-}
-
-const photos = [
-  { src:'hero-poster', category:'Locul', caption:'Vila, lacul și verdele parcului', width:1920,height:1271 },
-  { src:'terrace-detail', category:'Restaurant', caption:'Pe terasă, în ritmul tău', width:1280,height:853 },
-  { src:'restaurant', category:'Evenimente', caption:'Pregătiri pentru un moment special', width:1280,height:720 },
-  { src:'room-deluxe', category:'Camere', caption:'Un răgaz la Vila Zăvoi', width:1280,height:853 },
-  { src:'burger', category:'Restaurant', caption:'Din bucătăria restaurantului', width:1280,height:854 },
-  { src:'table', category:'Evenimente', caption:'În jurul aceleiași mese', width:1280,height:720 },
-  { src:'lakeside', category:'Locul', caption:'O masă lângă lac', width:1280,height:853 },
-  { src:'room', category:'Camere', caption:'Timp pentru odihnă', width:1280,height:853 },
-  { src:'drinks', category:'Restaurant', caption:'Culori și răcoare la bar', width:1280,height:854 },
-  { src:'celebration', category:'Evenimente', caption:'Detalii de sărbătoare', width:1280,height:720 },
-  { src:'villa', category:'Locul', caption:'La plimbare, pe lângă vilă', width:1280,height:853 },
-  { src:'fireplace', category:'Restaurant', caption:'În jurul focului', width:1280,height:853 },
-]
-
-function Gallery() {
-  const [filter, setFilter] = useState('Toate')
-  const [selected, setSelected] = useState(null)
-  const dialogRef = useRef(null)
-  const openerRef = useRef(null)
-  const filtered = photos.filter(photo => filter === 'Toate' || photo.category === filter)
-  const openPhoto = (index, event) => { openerRef.current = event.currentTarget; setSelected(index) }
-  const closePhoto = () => { dialogRef.current?.close(); setSelected(null); openerRef.current?.focus() }
-  useEffect(() => {
-    if (selected === null) return
-    const dialog = dialogRef.current
-    if (!dialog.open) dialog.showModal()
-    const previous = document.body.style.overflow
-    document.body.style.overflow = 'hidden'
-    return () => { document.body.style.overflow = previous }
-  }, [selected])
-  return <><section className="gallery-heading section-shell"><p className="eyebrow">VILA ZĂVOI ÎN IMAGINI</p><h1 tabIndex="-1">Un loc de văzut.<br /><em>Și de simțit.</em></h1><p>O plimbare prin spațiile și momentele noastre.</p><div className="gallery-filters" role="group" aria-label="Filtrează fotografiile">{['Toate','Locul','Restaurant','Camere','Evenimente'].map(category=><button key={category} aria-pressed={filter===category} onClick={()=>setFilter(category)}>{category}</button>)}</div></section><section className="gallery-grid section-shell" aria-label="Fotografii Vila Zăvoi">{filtered.map((photo,index)=><button key={photo.src} className="gallery-photo" onClick={event=>openPhoto(index,event)} aria-label={`Mărește fotografia: ${photo.caption}`}><img src={`/media/${photo.src}.webp`} alt={photo.caption} width={photo.width} height={photo.height} loading={index<2?'eager':'lazy'}/><span>{photo.caption}<span>＋</span></span></button>)}</section><p className="gallery-footnote section-shell" role="status">{filtered.length} fotografii · Imagini din arhiva Vila Zăvoi</p><dialog ref={dialogRef} className="lightbox" aria-label="Fotografie mărită" onCancel={event=>{event.preventDefault();closePhoto()}} onClick={event=>{if(event.target===event.currentTarget)closePhoto()}} onKeyDown={event=>{if(event.key==='ArrowRight')setSelected((selected+1)%filtered.length);if(event.key==='ArrowLeft')setSelected((selected-1+filtered.length)%filtered.length)}}>{selected!==null&&<><button className="lightbox-close" onClick={closePhoto} aria-label="Închide fotografia"><Icon name="close" size={28}/></button><button className="lightbox-prev" onClick={()=>setSelected((selected-1+filtered.length)%filtered.length)} aria-label="Fotografia precedentă"><Icon name="chevron" size={28}/></button><figure><img src={`/media/${filtered[selected].src}.webp`} alt={filtered[selected].caption}/><figcaption>{filtered[selected].caption}<span>{selected+1} / {filtered.length}</span></figcaption></figure><button className="lightbox-next" onClick={()=>setSelected((selected+1)%filtered.length)} aria-label="Fotografia următoare"><Icon name="chevron" size={28}/></button></>}</dialog></>
 }
 
 function Contact() {
@@ -314,7 +306,7 @@ export default function App({ initialRoute }) {
     window.scrollTo({ top: 0, behavior: 'instant' })
     setTimeout(() => mainRef.current?.querySelector('h1')?.focus({ preventScroll: true }), 30)
   }
-  return <div id="top" className={`site ${route==='/galerie'?'light-header-page':''}`} onClick={handleNavigation}><a className="skip-link" href="#main">Sari la conținut</a><Header route={route} menuOpen={menuOpen} setMenuOpen={setMenuOpen} media={heroVideo}/><main ref={mainRef} id="main">{route==='/'?<><Hero media={heroVideo} onReserve={startStayReservation}/><Intro/><Experiences/><TerraceBand/><Reviews/><Location/></>:route==='/restaurant'?<Restaurant/>:route==='/cazare'?<Accommodation/>:route==='/galerie'?<Gallery/>:route==='/contact'?<Contact/>:route==='/rezervari'?<Reservations request={reservationRequest}/>:<section className="not-found section-shell"><p className="eyebrow">PAGINĂ NEGĂSITĂ</p><h1 tabIndex="-1">Ne întoarcem <em>în parc?</em></h1><a className="button button-forest" href="/" data-page>Înapoi acasă</a></section>}</main><Footer/></div>
+  return <div id="top" className="site" onClick={handleNavigation}><a className="skip-link" href="#main">Sari la conținut</a><Header route={route} menuOpen={menuOpen} setMenuOpen={setMenuOpen} media={heroVideo}/><main ref={mainRef} id="main">{route==='/'?<><Hero media={heroVideo} onReserve={startStayReservation}/><Intro/><Experiences/><TerraceBand/><Reviews/><Location/></>:route==='/restaurant'?<Restaurant/>:route==='/cazare'?<Accommodation/>:route==='/galerie'?<Gallery/>:route==='/contact'?<Contact/>:route==='/rezervari'?<Reservations request={reservationRequest}/>:<section className="not-found section-shell"><p className="eyebrow">PAGINĂ NEGĂSITĂ</p><h1 tabIndex="-1">Ne întoarcem <em>în parc?</em></h1><a className="button button-forest" href="/" data-page>Înapoi acasă</a></section>}</main><Footer/></div>
 }
 
 export { pages }

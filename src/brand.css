@@ -1,5 +1,5 @@
 /* Supplied villa artwork: white over imagery and green, brown over ivory. */
-.site-header>.brand{grid-column:2;grid-row:1;justify-self:center}
+.site-header>.brand{grid-column:1;grid-row:1;justify-self:center}
 .desktop-nav-left{grid-column:1;grid-row:1;justify-self:end}
 .desktop-nav-right{grid-column:3;grid-row:1;justify-self:start}
 .header-controls{position:absolute;inset-inline-end:4.2%;display:flex;align-items:center;gap:12px;z-index:32}
@@ -8,17 +8,16 @@
 .navbar-sound[aria-pressed=false]{opacity:.75}
 @media(max-width:1150px){.header-controls{inset-inline-end:4%}}
 @media(max-width:650px){.header-controls{inset-inline-end:5%;gap:8px}}
-.brand .brand-logo{width:145px;height:auto;max-height:90px;object-fit:contain;transition:width .3s,max-height .3s}
+.brand .brand-logo{width:170px;height:auto;max-height:100px;object-fit:contain;transition:width .3s,max-height .3s}
 .brand .brand-logo-brown{display:none}
 .site-header.is-solid .brand-logo{width:112px;max-height:70px}
 .light-header-page .site-header:not(.is-solid) .brand-logo-white{display:none}
 .light-header-page .site-header:not(.is-solid) .brand-logo-brown{display:block}
 .brand-footer .brand-logo{width:172px;max-height:none}
 .section-logo{width:140px;height:auto;flex-shrink:0;object-fit:contain}
-.map-marker .map-logo{width:128px;height:auto;background:var(--forest);padding:16px 12px;box-shadow:-5px 8px 20px #183c3030}
 .stay-callout .stay-logo{width:120px;height:auto;flex-shrink:0}
 @media(max-width:900px){.section-logo{width:110px}.stay-callout .stay-logo{display:none}}
-@media(max-width:650px){.section-logo{width:90px;max-width:25vw}.map-marker .map-logo{width:112px;padding:14px 10px}}
+@media(max-width:650px){.section-logo{width:90px;max-width:25vw}}
 .hero-video{filter:saturate(.73)}
 @media(max-width:900px){.site-header .brand-logo{width:132px;max-height:82px}.site-header.is-solid .brand-logo{width:110px;max-height:68px}}
 @media(max-width:650px){.site-header .brand-logo{width:102px;max-height:64px}.site-header.is-solid .brand-logo{width:92px;max-height:57px}.brand-footer .brand-logo{width:162px;max-height:none}}

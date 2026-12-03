@@ -1,0 +1,398 @@
+[
+  {
+    "id": "room-overview",
+    "category": "Camere",
+    "caption": "Cameră cu pat dublu, birou și fotoliu",
+    "width": 2560,
+    "height": 1707,
+    "source": "https://www.hotelcastel.ro/vilazavoi/wp-content/uploads/2020/08/AXX_3245-scaled.jpg",
+    "variants": [
+      {
+        "src": "/media/accommodation/room-overview-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/media/accommodation/room-overview-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/media/accommodation/room-overview-1600.webp",
+        "width": 1600
+      }
+    ]
+  },
+  {
+    "id": "hall-skylight",
+    "category": "Spații comune",
+    "caption": "Holul vilei, sub ferestrele din acoperiș",
+    "width": 2560,
+    "height": 1707,
+    "source": "https://www.hotelcastel.ro/vilazavoi/wp-content/uploads/2020/08/AXX_3208-scaled.jpg",
+    "variants": [
+      {
+        "src": "/media/accommodation/hall-skylight-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/media/accommodation/hall-skylight-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/media/accommodation/hall-skylight-1600.webp",
+        "width": 1600
+      }
+    ]
+  },
+  {
+    "id": "room-bed",
+    "category": "Camere",
+    "caption": "Patul dublu și mobilierul camerei",
+    "width": 2560,
+    "height": 1707,
+    "source": "https://www.hotelcastel.ro/vilazavoi/wp-content/uploads/2020/08/AXX_3247-scaled.jpg",
+    "variants": [
+      {
+        "src": "/media/accommodation/room-bed-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/media/accommodation/room-bed-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/media/accommodation/room-bed-1600.webp",
+        "width": 1600
+      }
+    ]
+  },
+  {
+    "id": "room-window",
+    "category": "Camere",
+    "caption": "Camera, cu vedere spre ferestre",
+    "width": 2560,
+    "height": 1707,
+    "source": "https://www.hotelcastel.ro/vilazavoi/wp-content/uploads/2020/08/AXX_3246-scaled.jpg",
+    "variants": [
+      {
+        "src": "/media/accommodation/room-window-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/media/accommodation/room-window-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/media/accommodation/room-window-1600.webp",
+        "width": 1600
+      }
+    ]
+  },
+  {
+    "id": "room-desk",
+    "category": "Camere",
+    "caption": "Zona de birou, lângă fereastră",
+    "width": 2560,
+    "height": 1707,
+    "source": "https://www.hotelcastel.ro/vilazavoi/wp-content/uploads/2020/08/AXX_3249-scaled.jpg",
+    "variants": [
+      {
+        "src": "/media/accommodation/room-desk-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/media/accommodation/room-desk-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/media/accommodation/room-desk-1600.webp",
+        "width": 1600
+      }
+    ]
+  },
+  {
+    "id": "room-headboard",
+    "category": "Camere",
+    "caption": "Un detaliu al patului dublu",
+    "width": 2560,
+    "height": 1707,
+    "source": "https://www.hotelcastel.ro/vilazavoi/wp-content/uploads/2020/08/AXX_3250-scaled.jpg",
+    "variants": [
+      {
+        "src": "/media/accommodation/room-headboard-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/media/accommodation/room-headboard-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/media/accommodation/room-headboard-1600.webp",
+        "width": 1600
+      }
+    ]
+  },
+  {
+    "id": "room-wardrobe",
+    "category": "Camere",
+    "caption": "Dulapul din cameră",
+    "width": 2560,
+    "height": 1707,
+    "source": "https://www.hotelcastel.ro/vilazavoi/wp-content/uploads/2020/08/AXX_3223-scaled.jpg",
+    "variants": [
+      {
+        "src": "/media/accommodation/room-wardrobe-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/media/accommodation/room-wardrobe-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/media/accommodation/room-wardrobe-1600.webp",
+        "width": 1600
+      }
+    ]
+  },
+  {
+    "id": "room-entry",
+    "category": "Camere",
+    "caption": "Intrarea în cameră",
+    "width": 2560,
+    "height": 1707,
+    "source": "https://www.hotelcastel.ro/vilazavoi/wp-content/uploads/2020/08/AXX_3232-scaled.jpg",
+    "variants": [
+      {
+        "src": "/media/accommodation/room-entry-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/media/accommodation/room-entry-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/media/accommodation/room-entry-1600.webp",
+        "width": 1600
+      }
+    ]
+  },
+  {
+    "id": "bathroom-shower",
+    "category": "Băi",
+    "caption": "Baie cu cabină de duș",
+    "width": 2560,
+    "height": 1707,
+    "source": "https://www.hotelcastel.ro/vilazavoi/wp-content/uploads/2020/08/AXX_3233-scaled.jpg",
+    "variants": [
+      {
+        "src": "/media/accommodation/bathroom-shower-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/media/accommodation/bathroom-shower-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/media/accommodation/bathroom-shower-1600.webp",
+        "width": 1600
+      }
+    ]
+  },
+  {
+    "id": "bathroom-overview",
+    "category": "Băi",
+    "caption": "Baia, văzută dinspre ușă",
+    "width": 2560,
+    "height": 1707,
+    "source": "https://www.hotelcastel.ro/vilazavoi/wp-content/uploads/2020/08/AXX_3241-scaled.jpg",
+    "variants": [
+      {
+        "src": "/media/accommodation/bathroom-overview-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/media/accommodation/bathroom-overview-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/media/accommodation/bathroom-overview-1600.webp",
+        "width": 1600
+      }
+    ]
+  },
+  {
+    "id": "stair-landing",
+    "category": "Spații comune",
+    "caption": "Palierul scării, cu tablouri și plante",
+    "width": 2560,
+    "height": 1707,
+    "source": "https://www.hotelcastel.ro/vilazavoi/wp-content/uploads/2020/08/AXX_3216-1-scaled.jpg",
+    "variants": [
+      {
+        "src": "/media/accommodation/stair-landing-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/media/accommodation/stair-landing-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/media/accommodation/stair-landing-1600.webp",
+        "width": 1600
+      }
+    ]
+  },
+  {
+    "id": "hall-artwork",
+    "category": "Spații comune",
+    "caption": "Tablouri și uși din lemn, pe hol",
+    "width": 2560,
+    "height": 1707,
+    "source": "https://www.hotelcastel.ro/vilazavoi/wp-content/uploads/2020/08/AXX_3217-1-scaled.jpg",
+    "variants": [
+      {
+        "src": "/media/accommodation/hall-artwork-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/media/accommodation/hall-artwork-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/media/accommodation/hall-artwork-1600.webp",
+        "width": 1600
+      }
+    ]
+  },
+  {
+    "id": "stairs-mirror",
+    "category": "Spații comune",
+    "caption": "Scara interioară și oglinda de pe palier",
+    "width": 2560,
+    "height": 1707,
+    "source": "https://www.hotelcastel.ro/vilazavoi/wp-content/uploads/2020/08/AXX_3218-1-scaled.jpg",
+    "variants": [
+      {
+        "src": "/media/accommodation/stairs-mirror-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/media/accommodation/stairs-mirror-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/media/accommodation/stairs-mirror-1600.webp",
+        "width": 1600
+      }
+    ]
+  },
+  {
+    "id": "stair-gallery",
+    "category": "Spații comune",
+    "caption": "Tablourile din casa scării",
+    "width": 2560,
+    "height": 1707,
+    "source": "https://www.hotelcastel.ro/vilazavoi/wp-content/uploads/2020/08/AXX_3219-scaled.jpg",
+    "variants": [
+      {
+        "src": "/media/accommodation/stair-gallery-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/media/accommodation/stair-gallery-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/media/accommodation/stair-gallery-1600.webp",
+        "width": 1600
+      }
+    ]
+  },
+  {
+    "id": "landing-window",
+    "category": "Spații comune",
+    "caption": "Palierul cu fereastră înaltă",
+    "width": 2560,
+    "height": 1707,
+    "source": "https://www.hotelcastel.ro/vilazavoi/wp-content/uploads/2020/08/AXX_3220-scaled.jpg",
+    "variants": [
+      {
+        "src": "/media/accommodation/landing-window-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/media/accommodation/landing-window-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/media/accommodation/landing-window-1600.webp",
+        "width": 1600
+      }
+    ]
+  },
+  {
+    "id": "hall-staircase",
+    "category": "Spații comune",
+    "caption": "Treptele din lemn și holul de la etaj",
+    "width": 2560,
+    "height": 1707,
+    "source": "https://www.hotelcastel.ro/vilazavoi/wp-content/uploads/2020/08/AXX_3221-scaled.jpg",
+    "variants": [
+      {
+        "src": "/media/accommodation/hall-staircase-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/media/accommodation/hall-staircase-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/media/accommodation/hall-staircase-1600.webp",
+        "width": 1600
+      }
+    ]
+  },
+  {
+    "id": "hall-rooms",
+    "category": "Spații comune",
+    "caption": "Holul de acces spre camere",
+    "width": 2560,
+    "height": 1707,
+    "source": "https://www.hotelcastel.ro/vilazavoi/wp-content/uploads/2020/08/AXX_3222-scaled.jpg",
+    "variants": [
+      {
+        "src": "/media/accommodation/hall-rooms-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/media/accommodation/hall-rooms-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/media/accommodation/hall-rooms-1600.webp",
+        "width": 1600
+      }
+    ]
+  },
+  {
+    "id": "conference-door",
+    "category": "Spații comune",
+    "caption": "Spre sala de conferințe",
+    "width": 2560,
+    "height": 1707,
+    "source": "https://www.hotelcastel.ro/vilazavoi/wp-content/uploads/2020/08/AXX_3258-scaled.jpg",
+    "variants": [
+      {
+        "src": "/media/accommodation/conference-door-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/media/accommodation/conference-door-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/media/accommodation/conference-door-1600.webp",
+        "width": 1600
+      }
+    ]
+  }
+]

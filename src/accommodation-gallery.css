@@ -1,0 +1,56 @@
+.stay-photo-section {
+  padding-block: var(--section-space, 52px);
+  background: #eeeee5;
+  border-block: 1px solid #263f3514;
+}
+.stay-photo-heading { display: grid; grid-template-columns: 1.2fr 1fr; align-items: end; gap: 48px; margin-bottom: var(--heading-space, 26px); }
+.stay-photo-heading .eyebrow { color: #96603f; font-size: .875rem; margin-bottom: var(--copy-space, 14px); }
+.stay-photo-heading h2 { font-size: clamp(2.8rem, 4vw, 4.2rem); line-height: 1.04; letter-spacing: -.025em; }
+.stay-photo-heading h2 em { color: #79684d; }
+.stay-photo-intro { max-width: 420px; justify-self: end; }
+.stay-photo-intro p { font-size: 1rem; color: var(--muted); }
+.stay-photo-intro > span { display: block; margin-top: 12px; color: #79684d; font-size: .875rem; line-height: 1.5; }
+.stay-photo-featured-grid { display: grid; grid-template-columns: 1.2fr 1fr; gap: 18px; margin-bottom: 20px; }
+.stay-photo-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px 16px; }
+.stay-photo-card { display: flex; flex-direction: column; min-width: 0; padding: 0; background: transparent; color: var(--forest); text-align: left; }
+.stay-photo-frame { position: relative; display: block; width: 100%; aspect-ratio: 3 / 2; overflow: hidden; background: #dce1d4; }
+.stay-photo-frame img { width: 100%; height: 100%; object-fit: cover; transition: transform .6s cubic-bezier(.2,.6,.25,1); }
+.stay-photo-card:hover .stay-photo-frame img { transform: scale(1.035); }
+.stay-photo-zoom { position: absolute; top: 10px; right: 10px; display: grid; place-items: center; width: 32px; height: 32px; background: #f7f6f0ee; color: var(--forest); transition: background .2s, color .2s; }
+.stay-photo-zoom svg { width: 17px; height: 17px; }
+.stay-photo-card:is(:hover, :focus-visible) .stay-photo-zoom { background: var(--copper); color: #fff; }
+.stay-photo-caption { display: block; padding-top: 9px; font-size: .875rem; line-height: 1.5; }
+.stay-photo-category { display: none; }
+.stay-photo-card.is-featured { position: relative; height: clamp(300px, 27vw, 440px); }
+.stay-photo-card.is-featured .stay-photo-frame { height: 100%; aspect-ratio: auto; }
+.stay-photo-card.is-featured .stay-photo-frame::after { position: absolute; inset: 45% 0 0; content: ''; background: linear-gradient(transparent, #102c23c9); pointer-events: none; }
+.stay-photo-card.is-featured .stay-photo-caption { position: absolute; bottom: 24px; left: 26px; right: 26px; padding: 0; color: #f7f6f0; font-family: var(--serif); font-size: clamp(1.6rem, 2.2vw, 2.2rem); line-height: 1.1; }
+.stay-photo-card.is-featured .stay-photo-category { display: block; margin-bottom: 9px; color: #e8c39b; font-family: Manrope, sans-serif; font-size: .875rem; line-height: 1.4; letter-spacing: .12em; }
+.stay-photo-note { margin-top: 24px; padding-top: 18px; border-top: 1px solid #263f3526; color: var(--muted); font-size: .875rem; line-height: 1.8; }
+.stay-photo-note a { color: var(--forest); text-decoration: underline; text-decoration-color: #b56e4d99; text-underline-offset: 4px; }
+.stay-photo-lightbox .stay-photo-viewer-category { display: block; margin-bottom: 5px; color: #e3b58a; font-size: .875rem; }
+.stay-photo-lightbox .stay-photo-viewer-count { align-self: end; white-space: nowrap; }
+.stay-photo-lightbox > button { border: 1px solid #ffffff3b; }
+@media (max-width: 1000px) {
+  .stay-photo-heading { gap: 30px; }
+  .stay-photo-featured-grid { gap: 16px; }
+  .stay-photo-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (max-width: 650px) {
+  .stay-photo-heading { grid-template-columns: 1fr; gap: 18px; }
+  .stay-photo-heading h2 { font-size: 3rem; }
+  .stay-photo-intro { justify-self: start; max-width: none; }
+  .stay-photo-intro > span { margin-top: 8px; }
+  .stay-photo-featured-grid { grid-template-columns: 1fr; gap: 14px; margin-bottom: 18px; }
+  .stay-photo-card.is-featured { height: auto; aspect-ratio: 3 / 2; }
+  .stay-photo-card.is-featured .stay-photo-caption { left: 18px; right: 18px; bottom: 18px; font-size: 1.6rem; }
+  .stay-photo-card.is-featured .stay-photo-category { margin-bottom: 6px; }
+  .stay-photo-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 12px; }
+  .stay-photo-zoom { top: 7px; right: 7px; width: 28px; height: 28px; }
+  .stay-photo-zoom svg { width: 16px; height: 16px; }
+  .stay-photo-note { margin-top: 20px; padding-top: 14px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .stay-photo-frame img, .stay-photo-zoom { transition: none; }
+  .stay-photo-card:hover .stay-photo-frame img { transform: none; }
+}

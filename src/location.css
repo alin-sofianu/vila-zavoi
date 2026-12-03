@@ -1,0 +1,61 @@
+.location-pin {
+  position: absolute;
+  top: 51%;
+  left: 50%;
+  width: 80px;
+  height: 104px;
+  transform: translate(-50%, -50%);
+  overflow: visible;
+  pointer-events: none;
+}
+.location-pin-body { filter: drop-shadow(0 5px 5px #183c3030); }
+.location-pin-body path { fill: var(--forest); stroke: var(--paper); stroke-width: 2; }
+.location-pin-body circle { fill: var(--paper); }
+.location-pin-shadow { fill: var(--forest); opacity: .2; transform-origin: 40px 90px; }
+.location-pin-pulse { stroke: var(--copper); stroke-width: 1.8; opacity: 0; transform-origin: 40px 90px; }
+
+.location-map .map-label { bottom: 86px; }
+.location-map .map-caption { bottom: 18px; display: flex; flex-direction: column; align-items: center; gap: 5px; line-height: 1.4; }
+.map-caption-note { font-size: .875rem; color: #657561; }
+.map-directions { display: inline-flex; align-items: center; justify-content: center; gap: 8px; max-width: 100%; padding-bottom: 3px; color: var(--forest); font-size: 1rem; font-weight: 600; line-height: 1.5; border-bottom: 1px solid #183c3066; transition: color .2s, border-color .2s; }
+.map-directions-copy { min-width: 0; text-wrap: balance; }
+.map-directions-arrow { flex-shrink: 0; animation: map-external-link 2.4s ease-in-out infinite; }
+.location-map:is(:hover, :focus-visible) .map-directions { color: #8d5139; border-color: currentColor; }
+.location-map:is(:hover, :focus-visible) .map-directions-arrow { animation-duration: 1.6s; }
+@keyframes map-external-link {
+  0%, 65%, 100% { transform: translate(0, 0); }
+  32% { transform: translate(2.5px, -2.5px); }
+}
+
+.location-map:focus-visible .location-pin-body { animation: location-pin-float 1.6s ease-in-out infinite; }
+.location-map:focus-visible .location-pin-shadow { animation: location-pin-shadow 1.6s ease-in-out infinite; }
+.location-map:focus-visible .location-pin-pulse { animation: location-pin-pulse 1.6s ease-out infinite; }
+@media (hover: hover) and (pointer: fine) {
+  .location-map:hover .location-pin-body { animation: location-pin-float 1.6s ease-in-out infinite; }
+  .location-map:hover .location-pin-shadow { animation: location-pin-shadow 1.6s ease-in-out infinite; }
+  .location-map:hover .location-pin-pulse { animation: location-pin-pulse 1.6s ease-out infinite; }
+}
+@keyframes location-pin-float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+@keyframes location-pin-shadow {
+  0%, 100% { transform: scale(1); opacity: .2; }
+  50% { transform: scale(.8); opacity: .12; }
+}
+@keyframes location-pin-pulse {
+  0% { transform: scale(.6); opacity: .55; }
+  85%, 100% { transform: scale(1.5); opacity: 0; }
+}
+@media (max-width: 650px) {
+  .location-pin { width: 68px; height: 88px; }
+  .location-map .map-label { bottom: 104px; }
+  .location-map .map-caption { bottom: 16px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .location-map .location-pin-body,
+  .location-map .location-pin-shadow,
+  .location-map .location-pin-pulse,
+  .location-map .map-directions-arrow { animation: none !important; }
+  .location-pin-pulse { display: none; }
+}

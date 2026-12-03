@@ -1,0 +1,128 @@
+/* One typography layer for all pages: readable sizes, stronger weight, and
+   consistent contrast without changing the shared width or spacing scale. */
+:root {
+  --ink: #203b30;
+  --muted: #4b5c50;
+  --copper: #915135;
+  --readable-olive: #5b634b;
+  --readable-light: #f7f6f0;
+  --readable-light-muted: #d5e0d1;
+  --readable-warm: #efd1ad;
+  color: var(--ink);
+}
+body { font-size: 1.0625rem; font-weight: 450; line-height: 1.65; }
+p { line-height: 1.75; }
+.site h1, .site h2 { font-weight: 500; line-height: 1.08; }
+.site :is(h1, h2) em { font-weight: 500; }
+.experience h3, .stay-rate h3, .review-quotes blockquote,
+.reservation-contact-summary h3, .reservation-result h3 { font-weight: 500; }
+.site .eyebrow { font-size: .875rem; font-weight: 650; line-height: 1.5; letter-spacing: .09em; }
+
+.intro-text p, .experience > p, .location-copy > p:not(.eyebrow),
+.editorial-split p:not(.eyebrow), .events-section p:not(.eyebrow),
+.restaurant-section-intro, .restaurant-events-copy > p:not(.eyebrow),
+.stay-photo-intro p, .stay-pricing-source, .reservation-form-wrap > p:not(.eyebrow) {
+  font-size: 1.0625rem;
+  font-weight: 450;
+  line-height: 1.75;
+}
+.intro-text p, .experience > p, .location-copy > p:not(.eyebrow),
+.editorial-split p:not(.eyebrow), .events-section p:not(.eyebrow),
+.restaurant-section-intro, .restaurant-events-copy > p:not(.eyebrow),
+.stay-photo-intro p, .reservation-form-wrap > p:not(.eyebrow) { color: var(--muted); }
+.intro-text p, .editorial-split p:not(.eyebrow) { max-width: 65ch; }
+
+.intro h2 em, .section-heading h2 em, .reviews h2 em, .location h2 em,
+.editorial-split h2 em, .events-section h2 em, .stay-callout h2 em,
+.stay-amenities h2 em, .stay-photo-heading h2 em, .restaurant-section-heading h2 em,
+.restaurant-events-copy h2 em, .gallery-heading h1 em { color: var(--readable-olive); }
+.quiet-note, .rating small, .rating-note, .review-quotes small, .editorial-image figcaption,
+.gallery-footnote, .restaurant-archive-note, .stay-photo-intro > span,
+.stay-photo-note, .stay-rate-price small, .amenity-note, .form-note {
+  font-size: .875rem;
+  font-weight: 500;
+  line-height: 1.65;
+  color: var(--muted);
+}
+
+.desktop-nav a { font-size: 1rem; font-weight: 600; opacity: 1; }
+.site-header:not(.is-solid) .desktop-nav a { text-shadow: 0 1px 8px #07191099; }
+.light-header-page .site-header:not(.is-solid) .desktop-nav a { text-shadow: none; }
+.mobile-nav > a:not(.mobile-phone) { font-weight: 500; }
+.mobile-nav > span { font-size: .875rem; line-height: 1.6; letter-spacing: .06em; color: var(--readable-light-muted); }
+.button, .text-link, .restaurant-section-links a, .gallery-filters button {
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.5;
+}
+.button-copper:hover { background: #7d432b; }
+.restaurant-nav-phone { font-size: 1rem; }
+.experience-image > span { font-size: .875rem; font-weight: 600; line-height: 1.5; letter-spacing: .08em; }
+
+/* More separation from the footage and photographs, especially over bright
+   frames. The original hero media and framing remain intact. */
+.hero-shade { background: linear-gradient(#0b201f99 0%,#132d2255 42%,#0a1e1855 100%) }
+.page-hero-shade { background: linear-gradient(180deg, #102c23a6, #102c23a6 40%, #102c23d1); }
+.reservation-shade { background: linear-gradient(#102c23b3, #102c23d6); }
+.terrace-band-shade { background: #0b211ec4; }
+.restaurant-hero-shade { background: linear-gradient(90deg, #10251e, #10251ef7 29%, #10251ecc 46%, #10251e47 64%, #10251e05 82%), linear-gradient(0deg, #10251ebb, transparent 30%); }
+.home-hero .hero-copy h1, .page-hero h1, .restaurant-hero h1,
+.reservation-story h1, .terrace-band h2 { text-shadow: 0 2px 14px #06190dcc; }
+.home-hero .hero-copy h1 { line-height: 1.06; }
+.hero-copy h1 em, .page-hero h1 em, .restaurant-hero h1 em,
+.reservation-story h1 em, .terrace-band h2 em { color: var(--readable-warm); }
+.hero-copy .hero-eyebrow, .page-hero-copy .eyebrow, .restaurant-hero-copy .eyebrow,
+.reservation-story .eyebrow, .terrace-band .eyebrow { color: var(--readable-light); }
+.page-hero-copy > p:last-child:not(.eyebrow), .restaurant-hero-copy > p:not(.eyebrow),
+.reservation-story p:not(.eyebrow) { font-size: 1.0625rem; line-height: 1.75; color: var(--readable-light); }
+.hero-location span, .hero-location small, .hero-gallery, .restaurant-hero-bottom > span,
+.restaurant-hero-bottom > p { font-size: .875rem; font-weight: 600; line-height: 1.5; letter-spacing: .04em; color: var(--readable-light); }
+
+.hero-reservation label { font-size: .9375rem; font-weight: 600; line-height: 1.35; }
+.hero-reservation input, .form-grid input, .form-grid select { font-size: 1rem; font-weight: 500; color: var(--ink); }
+.hero-reservation .hero-reservation-submit { font-size: 1rem; padding-block: 10px; }
+.hero-reservation-note { font-size: .75rem; font-weight: 500; line-height: 1.5; color: var(--muted); }
+.form-grid label, .reservation-tabs button { font-size: 1rem; font-weight: 600; line-height: 1.5; }
+.reservation-contact-summary dt, .reservation-result p, .reservation-result a { font-size: 1rem; line-height: 1.65; }
+.reservation-contact-summary .eyebrow { font-size: .875rem; }
+
+.stay-amenity-group li { font-size: 1.0625rem; font-weight: 500; line-height: 1.6; }
+.stay-amenity-group h3 { font-size: .9375rem; font-weight: 650; letter-spacing: .07em; }
+.stay-pricing-source, .stay-pricing-bottom > p { color: var(--readable-light-muted); }
+.stay-pricing-bottom > p { font-size: .9375rem; line-height: 1.65; }
+.stay-rate-breakfast, .stay-rate-price > span { font-size: 1rem; font-weight: 500; }
+.stay-pricing h2 em, .restaurant-bar .restaurant-section-heading h2 em { color: var(--readable-warm); }
+.restaurant-bar .restaurant-section-intro { color: var(--readable-light-muted); }
+.restaurant-photo-caption, .stay-photo-caption, .gallery-photo > span,
+.lightbox figcaption, .restaurant-viewer figcaption {
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1.5;
+}
+.food-grid figcaption { font-size: 1.55rem; font-weight: 500; line-height: 1.3; }
+.restaurant-bar .restaurant-photo-caption { color: var(--readable-light); }
+.stay-photo-card.is-featured .stay-photo-frame::after { inset-block-start: 35%; background: linear-gradient(transparent, #102c23e6 65%, #102c23f2); }
+.stay-photo-card.is-featured .stay-photo-caption { font-weight: 500; line-height: 1.2; text-shadow: 0 2px 8px #06190db3; }
+.stay-photo-card.is-featured .stay-photo-category { color: var(--readable-light); font-weight: 600; letter-spacing: .08em; }
+.review-quotes figcaption { font-size: 1rem; line-height: 1.5; }
+
+.address-link, .hours h3, .hours p, .contact-box p, .contact-box > a.contact-address,
+.restaurant-events-phone { font-size: 1rem; line-height: 1.65; }
+.hours p, .contact-box p { color: var(--muted); }
+.contact-box h3 { font-size: 1rem; font-weight: 600; }
+.map-caption-note { font-size: .875rem; font-weight: 500; color: var(--muted); }
+.map-street, .map-park { padding: 2px 4px; background: #f7f6f0d9; color: #40523c; font-size: .875rem; font-weight: 600; line-height: 1.4; letter-spacing: .04em; }
+.map-label { color: #344c3a; font-weight: 500; }
+
+.site-footer .eyebrow { color: var(--readable-light-muted); }
+.footer-invitation h2 em { color: var(--readable-warm); }
+.footer-main h3 { font-size: 1rem; font-weight: 650; color: var(--readable-light); }
+.footer-nav, .footer-contact { font-size: 1rem; font-weight: 500; line-height: 1.7; color: #e1e9dd; }
+.footer-phone > span { font-size: .875rem; font-weight: 500; line-height: 1.5; letter-spacing: .08em; color: var(--readable-light-muted); }
+.footer-bottom { font-size: .875rem; line-height: 1.6; color: var(--readable-light-muted); }
+.footer-bottom > .back-to-top { font-weight: 600; color: var(--readable-light); }
+
+@media (max-width: 650px) {
+  .restaurant-hero-shade { background: linear-gradient(180deg, #10251e 0%, #10251e 40%, #10251ebd 56%, #10251e20 76%, #10251ea6); }
+  .map-park { top: 27%; left: 14%; }
+}

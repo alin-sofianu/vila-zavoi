@@ -7,6 +7,8 @@
     "dev": "vite",
     "images": "node scripts/optimize-media.mjs",
     "restaurant-media": "node scripts/prepare-restaurant-media.mjs",
+    "accommodation-media": "node scripts/prepare-accommodation-media.mjs",
+    "gallery-media": "node scripts/prepare-gallery-media.mjs",
     "prepare-media": "node scripts/prepare-brand-media.mjs",
     "build": "npm run prepare-media && vite build && vite build --ssr src/entry-server.jsx --outDir dist-ssr && node scripts/prerender.mjs",
     "lint": "oxlint",

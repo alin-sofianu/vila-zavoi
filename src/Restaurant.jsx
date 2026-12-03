@@ -9,6 +9,12 @@ const kitchen = ['american-burger', 'grilled-chicken', 'double-burger', 'hot-bur
 const bar = ['cocktails-bar', 'cappuccino', 'cocktails-citrus', 'bottles', 'fresh-orange', 'espresso', 'coffee-table', 'coffee-fire', 'lime', 'ice']
 const atmosphere = ['entrance', 'fireplace', 'piano', 'candlelight', 'warm-light', 'amber-reflections', 'flower']
 const photoOrder = [...kitchen, ...bar, ...atmosphere]
+const restaurantSections = [
+  { id: 'bucataria', label: 'Bucătărie' },
+  { id: 'barul', label: 'La bar' },
+  { id: 'atmosfera', label: 'Atmosferă' },
+  { id: 'evenimente', label: 'Evenimente' },
+]
 
 function Photo({ id, sizes = '(max-width: 650px) 44vw, (max-width: 1000px) 44vw, 29vw', priority = false, ...props }) {
   const photo = byId[id]
@@ -40,10 +46,56 @@ function PhotoCollection({ ids, className = '', onOpen }) {
 
 export default function Restaurant() {
   const [selected, setSelected] = useState(null)
+  const [activeSection, setActiveSection] = useState('bucataria')
+  const [navStuck, setNavStuck] = useState(false)
+  const sectionNavRef = useRef(null)
   const dialogRef = useRef(null)
   const openerRef = useRef(null)
   const isOpen = selected !== null
   const selectedPhoto = isOpen ? byId[photoOrder[selected]] : null
+
+  useEffect(() => {
+    const nav = sectionNavRef.current
+    const page = nav.parentElement
+    const sections = restaurantSections.map(section => document.getElementById(section.id)).filter(Boolean)
+    let frame = 0
+    let stickyTop = 0
+    let navHeight = 0
+
+    const update = () => {
+      frame = 0
+      setNavStuck(nav.getBoundingClientRect().top <= stickyTop + 1)
+      const readingLine = stickyTop + navHeight + 24
+      let current = restaurantSections[0].id
+      for (const section of sections) {
+        if (section.getBoundingClientRect().top <= readingLine) current = section.id
+      }
+      setActiveSection(current)
+    }
+    const schedule = () => { if (!frame) frame = requestAnimationFrame(update) }
+    const measure = () => {
+      stickyTop = Number.parseFloat(getComputedStyle(nav).top) || 0
+      navHeight = nav.getBoundingClientRect().height
+      page.style.setProperty('--restaurant-subnav-height', `${navHeight}px`)
+      schedule()
+    }
+
+    measure()
+    const observer = new ResizeObserver(measure)
+    observer.observe(nav)
+    window.addEventListener('scroll', schedule, { passive: true })
+    window.addEventListener('resize', measure)
+    const hashSection = sections.find(section => `#${section.id}` === window.location.hash)
+    if (hashSection) hashSection.scrollIntoView({ behavior: 'instant' })
+
+    return () => {
+      cancelAnimationFrame(frame)
+      observer.disconnect()
+      window.removeEventListener('scroll', schedule)
+      window.removeEventListener('resize', measure)
+      page.style.removeProperty('--restaurant-subnav-height')
+    }
+  }, [])
 
   useEffect(() => {
     if (!isOpen) return
@@ -76,13 +128,14 @@ export default function Restaurant() {
           <p>O plimbare prin parc. O masă împreună.<br/>Și toate motivele să mai rămâi.</p>
           <a className="button button-copper" href="/rezervari?tip=restaurant" data-page>Rezervă o masă</a>
         </div>
-        <div className="restaurant-hero-bottom"><span>PARCUL ZĂVOI · RÂMNICU VÂLCEA</span><p>Descoperă restaurantul</p></div>
       </div>
     </section>
 
-    <nav className="restaurant-sections section-shell" aria-label="Descoperă restaurantul">
-      <div><a href="#bucataria">Bucătărie</a><a href="#barul">La bar</a><a href="#atmosfera">Atmosferă</a><a href="#evenimente">Evenimente</a></div>
-      <a className="restaurant-nav-phone" href={TEL}>{PHONE}</a>
+    <nav ref={sectionNavRef} className={`restaurant-sections${navStuck ? ' is-stuck' : ''}`} aria-label="Descoperă restaurantul">
+      <div className="restaurant-sections-inner section-shell">
+        <div className="restaurant-section-links">{restaurantSections.map(section => <a key={section.id} href={`#${section.id}`} aria-current={activeSection === section.id ? 'location' : undefined}>{section.label}</a>)}</div>
+        <a className="restaurant-nav-phone" href={TEL}><span>Rezervări</span><strong>{PHONE}</strong></a>
+      </div>
     </nav>
 
     <section id="bucataria" className="restaurant-kitchen restaurant-section section-shell">

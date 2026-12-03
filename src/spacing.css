@@ -74,11 +74,11 @@
 
 .restaurant-hero { min-height: 640px; height: min(720px, 86svh); }
 .restaurant-hero-content { padding-block: 128px 62px; }
+.restaurant-hero-copy { max-width: 720px; }
 .restaurant-hero-copy .eyebrow { margin-bottom: 20px; }
 .restaurant-hero-copy > p:not(.eyebrow) { margin-top: 18px; }
 .restaurant-hero-copy .button { margin-top: 20px; }
 .restaurant-hero-bottom { bottom: 24px; }
-.restaurant-sections { padding-block: 18px; }
 .restaurant-section-intro .text-link { margin-top: 12px; }
 .restaurant-photo-grid { row-gap: 20px; }
 .restaurant-photo-caption { padding-top: 9px; }
@@ -152,7 +152,6 @@
   .restaurant-hero-copy .eyebrow { margin-bottom: 18px; }
   .restaurant-hero-copy > p:not(.eyebrow) { margin-top: 16px; }
   .restaurant-hero-copy .button { margin-top: 18px; }
-  .restaurant-sections { padding-block: 16px; }
   .restaurant-photo-grid { row-gap: 18px; }
   .restaurant-events-copy { padding-block: 38px 32px; }
   .restaurant-events-image { height: 260px; }
