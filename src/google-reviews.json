@@ -1,0 +1,94 @@
+{
+  "business": "OK Zăvoi",
+  "placeId": "ChIJT-N7D6w4TUcR78aux5upkgU",
+  "mapsUrl": "https://www.google.com/maps/search/?api=1&query=OK+Z%C4%83voi&query_place_id=ChIJT-N7D6w4TUcR78aux5upkgU",
+  "checkedOn": "2026-12-03",
+  "aggregate": {
+    "rating": 4,
+    "count": 717
+  },
+  "reviews": [
+    {
+      "id": "kundzu-csm",
+      "author": "kundzu csm",
+      "rating": 5,
+      "text": "Great food! Amazing view !",
+      "language": "en",
+      "googleProfileUrl": "https://www.google.com/maps/contrib/105864226721832824555/reviews",
+      "sourceUrl": "https://restaurantguru.com/Taverna-Zavoi-Ramnicu-Valcea",
+      "sourceReviewUrl": "https://restaurantguru.com/link/a1:31210971:rw18158225",
+      "ratingEvidence": "Google-attributed review; star fill width 100% in source HTML."
+    },
+    {
+      "id": "gabi",
+      "author": "gabi",
+      "rating": 5,
+      "text": "Está en un buen sitio",
+      "language": "es",
+      "googleProfileUrl": "https://www.google.com/maps/contrib/106817593523446694739/reviews",
+      "sourceUrl": "https://es.restaurantguru.com/Taverna-Zavoi-Ramnicu-Valcea",
+      "sourceReviewUrl": "https://es.restaurantguru.com/link/a1:31210971:rw22306429",
+      "ratingEvidence": "Google-attributed review; star fill width 100% in source HTML."
+    },
+    {
+      "id": "stefan-gogoase",
+      "author": "Stefan Gogoase",
+      "rating": 5,
+      "text": "One of the best places to relax in Ramnicu Vâlcea. The food is amazing and the atmosphere is great. In the hart of historical Zăvoi park there is no better place to spend an afternoon",
+      "language": "en",
+      "isLocalGuide": true,
+      "sourceType": "owner-provided",
+      "ratingEvidence": "Exact review text and 5/5 rating provided by the owner."
+    },
+    {
+      "id": "marian-massage-therapy",
+      "author": "marian massage therapy",
+      "rating": 5,
+      "text": "Very attractive and good inviroment place to drink and eat",
+      "language": "en",
+      "isLocalGuide": true,
+      "sourceType": "owner-provided",
+      "ratingEvidence": "Exact review text and 5/5 rating provided by the owner."
+    },
+    {
+      "id": "lucian-m",
+      "author": "Lucian M",
+      "rating": 5,
+      "text": "Great view, good food, very relaxing place to be.",
+      "language": "en",
+      "isLocalGuide": true,
+      "sourceType": "owner-provided",
+      "ratingEvidence": "Exact review text and 5/5 rating provided by the owner."
+    },
+    {
+      "id": "adrian-buru",
+      "author": "Adrian Buru",
+      "rating": 5,
+      "text": "We were served quickly and the food was tasty. We had a UPB student as our waiter who was very kind even though it was quite crowded on the terrace. Beautiful view of the lake, probably even more beautiful in the evening when the musical fountain is lit.",
+      "language": "en",
+      "isLocalGuide": true,
+      "sourceType": "owner-provided",
+      "ratingEvidence": "Exact review text and 5/5 rating provided by the owner."
+    },
+    {
+      "id": "laurentiu-bogdan-novacescu",
+      "author": "Laurentiu Bogdan Novacescu",
+      "rating": 5,
+      "text": "A great place to eat. Friendly staff. There are not many options on the menu, but what is offered is of very good quality.\nCustomers who consider themselves 5 stars can take a dip in the pool.",
+      "language": "en",
+      "isLocalGuide": true,
+      "sourceType": "owner-provided",
+      "ratingEvidence": "Exact review text and 5/5 rating provided by the owner."
+    },
+    {
+      "id": "sorin-babiciu",
+      "author": "SORIN BABICIU",
+      "rating": 5,
+      "text": "Beautiful, very beautiful. I don't know how it is usually, I was at an organized group event, what I can tell you is that it is beautiful. The interior, the service, the tasty food, the atmosphere, we also had a band... all in all, wonderful. I don't even know when it got past midnight. Try it, you might like it 🤗 …",
+      "language": "en",
+      "isLocalGuide": true,
+      "sourceType": "owner-provided",
+      "ratingEvidence": "Exact review text and 5/5 rating provided by the owner."
+    }
+  ]
+}

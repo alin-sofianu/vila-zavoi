@@ -40,21 +40,28 @@ export function AccommodationAmenities() {
 }
 
 const roomRates = [
-  { room: 'Single sau Double', price: 160, breakfast: 'Fără mic dejun' },
-  { room: 'Single', price: 180, breakfast: 'Cu mic dejun' },
-  { room: 'Double', price: 200, breakfast: 'Cu mic dejun' },
+  { room: 'Single sau Double', breakfast: 'Fără mic dejun' },
+  { room: 'Single', breakfast: 'Cu mic dejun' },
+  { room: 'Double', breakfast: 'Cu mic dejun' },
 ]
+const rateSheets = {
+  accommodation: { prices: [160, 180, 200], year: 2020, source: 'https://www.hotelcastel.ro/vilazavoi/cazare/', sourceLabel: 'pagina originală de cazare' },
+  reservations: { prices: [180, 200, 220], source: 'https://www.hotelcastel.ro/vilazavoi/rezervari/', sourceLabel: 'pagina originală de rezervări' },
+}
 
-export function AccommodationPricing() {
-  return <section className="stay-pricing" aria-labelledby="stay-pricing-title">
+export function AccommodationPricing({ variant = 'accommodation' }) {
+  const sheet = rateSheets[variant] || rateSheets.accommodation
+  const onReservations = variant === 'reservations'
+  const titleId = onReservations ? 'reservation-pricing-title' : 'stay-pricing-title'
+  return <section className="stay-pricing" aria-labelledby={titleId}>
     <div className="section-shell">
-      <div className="stay-pricing-heading"><div><p className="eyebrow">PLANIFICĂ-ȚI SEJURUL</p><h2 id="stay-pricing-title">Tarife de <em>cazare.</em></h2></div><div className="stay-pricing-source"><p>Tarife publicate pentru <strong>2020</strong>.</p><p>Pentru tariful actual și disponibilitate, <a href="tel:+40744487505">sună-ne la 0744 487 505</a>.</p></div></div>
-      <div className="stay-pricing-grid">{roomRates.map(rate => <article className="stay-rate" key={rate.room}>
+      <div className="stay-pricing-heading"><div><p className="eyebrow">PLANIFICĂ-ȚI SEJURUL</p><h2 id={titleId}>Tarife de <em>cazare.</em></h2></div><div className="stay-pricing-source"><p>{sheet.year ? <>Tarife publicate pentru <strong>{sheet.year}</strong>.</> : 'Tarife afișate pe pagina originală de rezervări.'}</p><p>Pentru tariful actual și disponibilitate, <a href="tel:+40744487505">sună-ne la 0744 487 505</a>.</p></div></div>
+      <div className="stay-pricing-grid">{roomRates.map((rate, index) => <article className="stay-rate" key={rate.room}>
         <h3>{rate.room}</h3>
-        <p className="stay-rate-price"><strong>{rate.price}</strong><span>RON<small>/ noapte</small></span></p>
+        <p className="stay-rate-price"><strong>{sheet.prices[index]}</strong><span>RON<small>/ noapte</small></span></p>
         <p className="stay-rate-breakfast">{rate.breakfast}</p>
       </article>)}</div>
-      <div className="stay-pricing-bottom"><p>Tarifele de mai sus provin din <a href="https://www.hotelcastel.ro/vilazavoi/cazare/" target="_blank" rel="noreferrer">pagina originală de cazare</a> și se referă la anul 2020. Confirmă prețul pentru datele dorite înainte de rezervare.</p><a className="button button-copper" href="/rezervari?tip=cazare" data-page>Planifică un sejur</a></div>
+      <div className="stay-pricing-bottom"><p>Tarifele de mai sus provin din <a href={sheet.source} target="_blank" rel="noopener noreferrer">{sheet.sourceLabel}</a>{sheet.year ? ` și se referă la anul ${sheet.year}.` : '.'} Confirmă prețul pentru datele dorite înainte de rezervare.</p>{onReservations ? <a className="button button-copper" href="tel:+40744487505">Confirmă tariful și disponibilitatea</a> : <a className="button button-copper" href="/rezervari?tip=cazare" data-page>Planifică un sejur</a>}</div>
     </div>
   </section>
 }
