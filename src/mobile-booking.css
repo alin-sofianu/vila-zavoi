@@ -1,0 +1,54 @@
+.mobile-booking-bar { display: none; }
+
+@media (max-width: 900px) {
+  .mobile-booking-bar:not([hidden]) {
+    position: fixed;
+    inset: auto 0 0;
+    z-index: 28;
+    display: grid;
+    grid-template-columns: 1fr 1.25fr;
+    gap: 10px;
+    padding: 10px max(16px, env(safe-area-inset-right)) calc(10px + env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left));
+    border-top: 1px solid #263f3526;
+    background: #f7f6f0f5;
+    box-shadow: 0 -6px 24px #102c2314;
+    backdrop-filter: blur(12px);
+    animation: mobile-booking-enter .22s ease-out both;
+  }
+  .mobile-booking-action {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    min-width: 0;
+    min-height: 44px;
+    padding: 10px 16px;
+    border: 1px solid #183c304d;
+    border-radius: 999px;
+    color: var(--forest);
+    font-size: 1rem;
+    font-weight: 650;
+    line-height: 1.25;
+    transition: background .2s, color .2s;
+  }
+  .mobile-booking-call:hover { background: #e6e9df; }
+  .mobile-booking-reserve { background: var(--forest); color: var(--paper); border-color: var(--forest); }
+  .mobile-booking-reserve:hover { background: var(--deep); }
+  .mobile-booking-action:focus-visible { outline-offset: 3px; }
+
+  /* The fixed controls must leave the final footer links reachable. */
+  body:has(.mobile-booking-bar:not([hidden])) { padding-bottom: calc(65px + env(safe-area-inset-bottom)); }
+
+  /* Give menus, photo viewers and keyboard input the available screen space. */
+  body:has(dialog[open]) .mobile-booking-bar,
+  body:has(input:focus, select:focus, textarea:focus, [contenteditable="true"]:focus) .mobile-booking-bar { display: none; }
+}
+
+@keyframes mobile-booking-enter {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .mobile-booking-bar:not([hidden]) { animation: none; }
+  .mobile-booking-action { transition: none; }
+}

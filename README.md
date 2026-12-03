@@ -13,6 +13,8 @@ npm.cmd run build
 
 The build produces a static `dist/` folder with pre-rendered HTML for every page and a `404.html`. `dist-ssr/` is an intermediate rendering bundle and is not the folder to publish. The project keeps the existing React compiler and Tailwind Vite plugins.
 
+On screens up to 900 pixels wide, compact `Sună` and `Rezervă` controls appear once the page's hero has scrolled out of view. `Sună` calls the supplied business number; `Rezervă` opens `/rezervari` at the top of the page, carrying the restaurant/accommodation context when applicable and preserving form state when already on `/rezervari`. The bar hides over the hero, while the mobile menu or a photo viewer is open, and during input focus. Footer clearance, device safe areas, accessible tap targets, and reduced-motion preferences are respected. This is implemented in `src/MobileBookingBar.jsx` and `src/mobile-booking.css`.
+
 ## Hero film and supplied logos
 
 The active, compressed hero file is:
