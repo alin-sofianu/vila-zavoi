@@ -78,7 +78,7 @@ p { line-height: 1.75; }
 .hero-location span, .hero-location small, .hero-gallery, .restaurant-hero-bottom > span,
 .restaurant-hero-bottom > p { font-size: .875rem; font-weight: 600; line-height: 1.5; letter-spacing: .04em; color: var(--readable-light); }
 
-.hero-reservation label { font-size: .9375rem; font-weight: 600; line-height: 1.35; }
+.hero-reservation label { font-size: .9375rem; font-weight: 600; line-height: 1; }
 .hero-reservation input, .form-grid input, .form-grid select { font-size: 1rem; font-weight: 500; color: var(--ink); }
 .hero-reservation .hero-reservation-submit { font-size: 1rem; padding-block: 10px; }
 .hero-reservation-note { font-size: .75rem; font-weight: 500; line-height: 1.5; color: var(--muted); }

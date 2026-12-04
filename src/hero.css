@@ -21,7 +21,7 @@
 
 .hero-reservation{flex:none;width:100%;margin-bottom:auto;padding:24px 26px 18px;background:#f7f6f0f5;color:var(--forest);border:1px solid #ffffff60;border-top:2px solid #b98663;box-shadow:0 15px 50px #081a1433;text-align:left}
 .hero-reservation-fields{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:16px}
-.hero-reservation label{display:flex;flex-direction:column;min-width:0;font-size:.875rem;line-height:1.3;font-weight:500;letter-spacing:0}
+.hero-reservation label{display:flex;flex-direction:column;min-width:0;font-size:.875rem;line-height:1;font-weight:500;letter-spacing:0}
 .hero-contact-field{grid-column:span 4}
 .hero-date-field{grid-column:span 3}
 .hero-guest-field{grid-column:span 2}
