@@ -25,10 +25,10 @@
 .hero-contact-field{grid-column:span 4}
 .hero-date-field{grid-column:span 3}
 .hero-guest-field{grid-column:span 2}
-.hero-reservation input{display:block;width:100%;min-width:0;height:44px;margin-top:5px;padding:0 12px;border:1px solid #263f3533;background:#ffffffa8;color:var(--forest);font-size:1rem;font-weight:400;line-height:normal;color-scheme:light}
+.hero-reservation input{display:block;width:100%;min-width:0;height:42px;margin-top:3px;padding:0 12px;border:1px solid #263f3533;background:#ffffffa8;color:var(--forest);font-size:1rem;font-weight:400;line-height:normal;color-scheme:light}
 .hero-reservation input:hover{border-color:#9c8060}
 .hero-reservation input:user-invalid{border-color:#a4503e}
-.hero-reservation .hero-reservation-submit{grid-column:span 2;align-self:end;min-height:44px;padding:12px}
+.hero-reservation .hero-reservation-submit{grid-column:span 2;align-self:end;min-height:42px;padding:12px}
 .hero-reservation-note{font-size:.75rem;line-height:1.5;color:#687061;margin-top:12px}
 .reservation-contact-summary{padding:20px;margin-block:25px;border:1px solid #263f3526;background:#e8ecdf}
 .reservation-contact-summary .eyebrow{font-size:.65rem;letter-spacing:.13em;margin-bottom:10px}
@@ -52,7 +52,7 @@
   .hero-reservation-fields{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 10px}
   .hero-contact-field,.hero-date-field,.hero-guest-field{grid-column:span 1}
   .hero-contact-field:first-child{grid-column:1/-1}
-  .hero-reservation input{padding-inline:8px}
+  .hero-reservation input{padding-inline:8px;height: 42px;}
   .hero-reservation .hero-reservation-submit{grid-column:1/-1;margin-top:3px}
   .hero-reservation-note{margin-top:9px;font-size:.75rem}
 }
