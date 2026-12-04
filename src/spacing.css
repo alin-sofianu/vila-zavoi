@@ -143,7 +143,7 @@
   .footer-bottom { padding-block: 14px; }
   .page-hero { height: 420px; }
   .page-hero-copy { bottom: 32px; }
-  .hero-content { gap: 10px; }
+  .hero-content { gap: 5px; }
   .hero-reservation { padding-block: 12px; }
   .hero-reservation-fields { row-gap: 6px; }
   .hero-reservation-note { margin-top: 7px; }

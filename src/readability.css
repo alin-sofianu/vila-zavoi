@@ -68,7 +68,7 @@ p { line-height: 1.75; }
 .restaurant-hero-shade { background: linear-gradient(90deg, #10251e, #10251ef7 29%, #10251ecc 46%, #10251e47 64%, #10251e05 82%), linear-gradient(0deg, #10251ebb, transparent 30%); }
 .home-hero .hero-copy h1, .page-hero h1, .restaurant-hero h1,
 .reservation-story h1, .terrace-band h2 { text-shadow: 0 2px 14px #06190dcc; }
-.home-hero .hero-copy h1 { line-height: 1.06; }
+.home-hero .hero-copy h1 { line-height: .9; }
 .hero-copy h1 em, .page-hero h1 em, .restaurant-hero h1 em,
 .reservation-story h1 em, .terrace-band h2 em { color: var(--readable-warm); }
 .hero-copy .hero-eyebrow, .page-hero-copy .eyebrow, .restaurant-hero-copy .eyebrow,
